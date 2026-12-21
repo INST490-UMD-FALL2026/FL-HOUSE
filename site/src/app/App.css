@@ -1,0 +1,49 @@
+.page {
+  padding-right: var(--rail);
+  padding-top: var(--topbar);
+}
+#main:focus {
+  outline: none;
+}
+.skip {
+  position: fixed;
+  left: 1rem;
+  top: 0.6rem;
+  z-index: 60;
+  padding: 0.5rem 0.8rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 600;
+  text-decoration: none;
+  transform: translateY(-300%);
+}
+.skip:focus {
+  transform: none;
+}
+.startup {
+  min-height: 100vh;
+  display: grid;
+  align-content: center;
+  gap: 1rem;
+  padding: var(--gutter);
+  background: var(--plate);
+  color: var(--plate-ink);
+}
+.startup .display {
+  font-size: var(--t-chapter);
+  max-width: 16ch;
+}
+.startup p {
+  max-width: 34rem;
+  color: var(--plate-ink-2);
+}
+.startup .btn {
+  justify-self: start;
+  border-color: var(--plate-ink);
+  color: var(--plate-ink);
+}
+.startup details {
+  font-family: var(--mono);
+  font-size: var(--t-data);
+  color: var(--plate-ink-3);
+}

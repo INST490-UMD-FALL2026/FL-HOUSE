@@ -1,0 +1,120 @@
+{
+ "startup": [
+  "analysis/owner-profiles/name_concentration.py",
+  "api/association_query.py",
+  "api/associations.py",
+  "api/close_names.py",
+  "api/concentration.py",
+  "api/data/close-names/source-verification.json",
+  "api/data/derivation/duval.json",
+  "api/data/leon-12073002008-parcels.geojson",
+  "api/data/parcel_lookup/manifest.json",
+  "api/data/parcels/manifest.json",
+  "api/data/population/population.json",
+  "api/data/research/manifest.json",
+  "api/data/research/profiles.json",
+  "api/data/research/sales.json",
+  "api/derivation.py",
+  "api/investigation.py",
+  "api/neighborhood.py",
+  "api/parcel_lookup.py",
+  "api/parcels.py",
+  "api/population.py",
+  "api/research.py",
+  "app/data/investigation.json",
+  "app/data/uncertainty.json",
+  "asgi_call.py",
+  "config/__init__.py",
+  "config/tiers.py",
+  "config/use_codes.py",
+  "scripts/rebuild_candidate.py",
+  "site_api.py"
+ ],
+ "groups": [
+  {
+   "prefix": "/api/research/",
+   "files": [
+    "api/data/research/graph.json",
+    "api/data/research/manifest.json",
+    "api/data/research/paths.json",
+    "api/data/research/profiles.json",
+    "api/data/research/sales.json"
+   ]
+  },
+  {
+   "prefix": "/api/research/close-names",
+   "files": [
+    "api/data/close-names/candidates.json",
+    "analysis/rebuild/reference/investigation-c.json"
+   ]
+  },
+  {
+   "prefix": "/api/research/associations",
+   "files": [
+    "api/data/associations/candidate.json",
+    "api/data/parcels/parcels.sqlite"
+   ]
+  },
+  {
+   "prefix": "/api/investigation/parcels",
+   "files": [
+    "api/data/parcels/parcels.sqlite"
+   ]
+  },
+  {
+   "prefix": "/api/investigation/parcel-metadata",
+   "files": [
+    "api/data/parcel_lookup/lookup.sqlite",
+    "api/data/parcels/parcels.sqlite"
+   ]
+  }
+ ],
+ "gzip": [
+  "analysis/rebuild/reference/investigation-c.json",
+  "api/data/associations/candidate.json",
+  "api/data/close-names/candidates.json",
+  "api/data/parcel_lookup/lookup.sqlite",
+  "api/data/parcels/parcels.sqlite",
+  "api/data/research/graph.json",
+  "api/data/research/paths.json",
+  "app/data/investigation.json"
+ ],
+ "all": [
+  "analysis/owner-profiles/name_concentration.py",
+  "analysis/rebuild/reference/investigation-c.json",
+  "api/association_query.py",
+  "api/associations.py",
+  "api/close_names.py",
+  "api/concentration.py",
+  "api/data/associations/candidate.json",
+  "api/data/close-names/candidates.json",
+  "api/data/close-names/source-verification.json",
+  "api/data/derivation/duval.json",
+  "api/data/leon-12073002008-parcels.geojson",
+  "api/data/parcel_lookup/lookup.sqlite",
+  "api/data/parcel_lookup/manifest.json",
+  "api/data/parcels/manifest.json",
+  "api/data/parcels/parcels.sqlite",
+  "api/data/population/population.json",
+  "api/data/research/graph.json",
+  "api/data/research/manifest.json",
+  "api/data/research/paths.json",
+  "api/data/research/profiles.json",
+  "api/data/research/sales.json",
+  "api/derivation.py",
+  "api/investigation.py",
+  "api/neighborhood.py",
+  "api/parcel_lookup.py",
+  "api/parcels.py",
+  "api/population.py",
+  "api/research.py",
+  "app/data/investigation.json",
+  "app/data/uncertainty.json",
+  "asgi_call.py",
+  "config/__init__.py",
+  "config/tiers.py",
+  "config/use_codes.py",
+  "scripts/rebuild_candidate.py",
+  "site_api.py"
+ ]
+}

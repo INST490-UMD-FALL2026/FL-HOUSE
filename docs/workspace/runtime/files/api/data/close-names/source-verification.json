@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "candidate_sha256": "b9e1d467d92cd44408159aaa263540fd5cd4949b2b8e95628527e6a3a0cace4c",
+  "script_sha256": "ebf7a83d840a686b37d18e58d50843a4c02df0d5e0335ec6d33c48b073d39a5f",
+  "source_rows_scanned": 12808196,
+  "members": {
+    "cordata0.txt": 1280693,
+    "cordata1.txt": 1280953,
+    "cordata2.txt": 1280886,
+    "cordata3.txt": 1280973,
+    "cordata4.txt": 1280925,
+    "cordata5.txt": 1280730,
+    "cordata6.txt": 1280786,
+    "cordata7.txt": 1280748,
+    "cordata8.txt": 1280754,
+    "cordata9.txt": 1280748
+  },
+  "unresolved_public_cohort": 2800,
+  "distinct_source_rows_verified": 61289,
+  "checks": {
+    "close_suggestions": 81238,
+    "exact_candidates": 1421,
+    "method/bounded_core_levenshtein": 80509,
+    "method/exact_normalized_name": 1421,
+    "method/token_order_only": 124,
+    "method/same_core_suffix_variant": 605
+  },
+  "state_counts": {
+    "none_under_declared_rules": 1230,
+    "close_single_suggestion": 410,
+    "close_ambiguous_suggestions": 516,
+    "exact_ambiguous_candidates": 591,
+    "exact_single_candidate": 53
+  },
+  "seconds": 55.19,
+  "author_search_or_distance_imported": false,
+  "privacy": "New registry names and private grouping values are not stored; the saved check record holds counts only.",
+  "limits": [
+    "Every listed alternative is checked against the raw source and a second, full edit-distance calculation; this does not prove every real match is found",
+    "Source record counts checked; uniqueness of all 12.8m IDs not rechecked here",
+    "Not checked: accuracy on a 200-pair hand sample, legal identity and control, adding names from county files, and whether the source is current"
+  ]
+}

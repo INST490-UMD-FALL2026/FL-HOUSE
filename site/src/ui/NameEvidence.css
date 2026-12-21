@@ -1,0 +1,116 @@
+.namev-box {
+  container-type: inline-size;
+}
+.namev .kv {
+  grid-template-columns: minmax(6rem, 9.5rem) minmax(0, 1fr);
+}
+.namev .kv > dd.mono {
+  white-space: nowrap;
+}
+.namev {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(8rem, 11rem) minmax(0, 1fr);
+  align-items: stretch;
+}
+.namev-side {
+  padding: 1.1rem 1.25rem 1.2rem;
+  background: var(--sheet);
+  border: 1px solid var(--rule);
+  min-width: 0;
+}
+.namev-roll {
+  border-top: 3px solid var(--src-roll);
+}
+.namev-filing {
+  border-top: 3px solid var(--src-sunbiz);
+  display: grid;
+  gap: 1.25rem;
+}
+.namev-filing article + article {
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--hair);
+}
+.namev-name {
+  margin: 0.4rem 0 0.8rem;
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.namev .note {
+  margin-top: 0.8rem;
+}
+.namev-link {
+  position: relative;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 0.5rem;
+  padding: 0 0.6rem;
+  text-align: center;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.namev-link-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  border-top: 2px dashed var(--signal);
+}
+.namev-link p,
+.namev-link .tag {
+  position: relative;
+  background: var(--bg);
+  padding-inline: 0.4rem;
+}
+.namev-link p {
+  transform: translateY(-1.1rem);
+}
+.namev-link .tag {
+  transform: translateY(0.9rem);
+}
+@container (max-width: 54rem) {
+  .namev {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .namev-link {
+    padding: 1.6rem 0;
+  }
+  .namev-link-line {
+    left: 50%;
+    right: auto;
+    top: 0;
+    bottom: 0;
+    border-top: 0;
+    border-left: 2px dashed var(--signal);
+  }
+  .namev-link p {
+    transform: none;
+  }
+  .namev-link .tag {
+    transform: none;
+  }
+}
+
+@container (max-width: 24rem) {
+  .namev .kv {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .namev .kv > dd {
+    border-top: 0;
+    padding-top: 0;
+  }
+  .namev .kv > dt {
+    padding-bottom: 0.1rem;
+  }
+  .namev .kv > dd.mono {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .namev-side {
+    padding: 0.9rem 0.9rem 1rem;
+  }
+}

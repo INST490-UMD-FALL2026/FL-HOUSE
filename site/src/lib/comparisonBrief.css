@@ -1,0 +1,343 @@
+@page {
+  size: A4 portrait;
+  margin: 13mm;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #eeeae1;
+  color: #223b34;
+  font:
+    13px/1.45 Arial,
+    sans-serif;
+}
+
+.comparison-brief {
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 30px;
+  background: #fffef8;
+}
+
+.brief-tools {
+  max-width: 800px;
+  margin: 15px auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 16px;
+}
+
+.brief-tools p {
+  font-size: 13px;
+}
+
+.brief-tools button {
+  padding: 10px 14px;
+  border: 1px solid #35554a;
+  background: #244b40;
+  color: white;
+  cursor: pointer;
+  font: inherit;
+}
+
+.brief-tools button:focus-visible {
+  outline: 3px solid #ad633d;
+  outline-offset: 3px;
+}
+
+header {
+  border-top: 3px solid #294c40;
+  padding-top: 13px;
+  margin-bottom: 18px;
+}
+
+.brief-kicker {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  margin: 0 0 8px;
+}
+
+h1 {
+  font:
+    27px/1.15 Georgia,
+    serif;
+  margin: 0 0 9px;
+}
+
+h2 {
+  font:
+    bold 13px/1.4 Arial,
+    sans-serif;
+  margin: 15px 0 6px;
+}
+
+p {
+  margin: 6px 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 13px;
+}
+
+caption {
+  text-align: left;
+  font-size: 13px;
+  padding: 4px 0 8px;
+}
+
+thead th {
+  text-align: left;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 9px 7px;
+  background: #e8ecdf;
+  border-top: 1px solid #8a9f89;
+  border-bottom: 1px solid #8a9f89;
+}
+
+thead th:first-child {
+  width: 28%;
+}
+
+thead th:nth-child(2) {
+  width: 14%;
+}
+
+thead th:nth-child(3) {
+  width: 15%;
+}
+
+thead th:nth-child(4) {
+  width: 25%;
+}
+
+thead th:nth-child(5) {
+  width: 18%;
+}
+
+tbody th,
+tbody td {
+  padding: 10px 7px 3px;
+  text-align: left;
+  vertical-align: top;
+  font-weight: normal;
+}
+
+tbody th {
+  font-weight: bold;
+}
+
+tbody {
+  break-inside: avoid;
+}
+
+small {
+  display: block;
+  font-size: 13px;
+  font-weight: normal;
+  margin-top: 3px;
+}
+
+.brief-number {
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+.brief-order {
+  color: #6e5746;
+  font-weight: normal;
+}
+
+.brief-row-note td {
+  padding-top: 2px;
+  padding-bottom: 10px;
+  font-size: 13px;
+  color: #4d6054;
+  border-bottom: 1px solid #bdc7b7;
+}
+
+.brief-population {
+  font-size: 13px;
+  margin: 9px 0 12px;
+}
+
+.brief-context {
+  border-top: 1px solid #8a9f89;
+}
+
+.brief-context > p,
+.brief-limits p,
+footer p {
+  font-size: 13px;
+}
+
+dl {
+  margin: 8px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px 20px;
+}
+
+dt {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+dd {
+  font-size: 13px;
+  margin: 2px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.brief-limits,
+footer {
+  border-top: 1px solid #bdc7b7;
+  margin-top: 12px;
+  break-inside: avoid;
+}
+
+.brief-permalink {
+  display: block;
+  font: 10px/1.5 monospace;
+  overflow-wrap: anywhere;
+  color: #244c40;
+  margin-top: 7px;
+}
+
+@media screen and (max-width: 600px) {
+  .comparison-brief {
+    margin: 12px 0;
+    padding: 18px 16px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  table,
+  caption,
+  tbody {
+    display: block;
+  }
+  table {
+    font-size: 13px;
+  }
+  thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  tbody {
+    border-top: 1px solid #8a9f89;
+    padding: 8px 0;
+  }
+  tbody tr:not(.brief-row-note) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px 16px;
+  }
+  tbody th {
+    grid-column: 1 / -1;
+    font-size: 14px;
+  }
+  tbody th,
+  tbody td {
+    padding: 6px 0;
+  }
+  td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font:
+      10px/1.4 Arial,
+      sans-serif;
+    color: #4d6054;
+    margin-bottom: 5px;
+  }
+  .brief-number {
+    font-size: 17px;
+  }
+  .brief-row-note,
+  .brief-row-note td {
+    display: block;
+  }
+  .brief-row-note td {
+    border: 0;
+    font-size: 13px;
+  }
+  small {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+  }
+  dl {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .brief-tools {
+    flex-wrap: wrap;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+    font-size: 10pt;
+  }
+  .brief-tools {
+    display: none;
+  }
+  .comparison-brief {
+    max-width: none;
+    padding: 0;
+    margin: 0;
+    background: white;
+  }
+  h1 {
+    font-size: 19pt;
+  }
+  header {
+    margin-bottom: 10px;
+  }
+  table {
+    font-size: 9pt;
+  }
+  .brief-number {
+    font-size: 11pt;
+  }
+  h2 {
+    font-size: 9pt;
+    margin-top: 10px;
+  }
+  .brief-context > p,
+  .brief-limits p,
+  footer p,
+  dd {
+    font-size: 8pt;
+  }
+  dt,
+  .brief-row-note td,
+  .brief-population,
+  caption,
+  small,
+  thead th {
+    font-size: 7.5pt;
+  }
+  .brief-permalink {
+    font-size: 7.5pt;
+  }
+  dl {
+    gap: 5px 16px;
+  }
+  a {
+    color: inherit;
+    text-decoration: underline;
+  }
+}

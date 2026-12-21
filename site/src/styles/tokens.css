@@ -1,0 +1,193 @@
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("../assets/fonts/SourceSans3-variable.woff2") format("woff2-variations");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("../assets/fonts/IBMPlexMono-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("../assets/fonts/IBMPlexMono-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("../assets/fonts/IBMPlexMono-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+
+  --sans: "Source Sans 3", "Source Sans Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --display: var(--sans);
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --t-hero: clamp(2.6rem, 1.2rem + 5.4vw, 6.4rem);
+  --t-chapter: clamp(2.3rem, 1.3rem + 3.6vw, 4.6rem);
+  --t-section: clamp(1.7rem, 1.25rem + 1.5vw, 2.6rem);
+  --t-step: clamp(1.45rem, 1.2rem + 0.8vw, 1.95rem);
+  --t-lede: clamp(1.14rem, 1.04rem + 0.4vw, 1.36rem);
+  --t-body: 1.0625rem;
+  --t-small: 0.9375rem;
+  --t-label: 0.71875rem;
+  --t-data: 0.8125rem;
+
+  --sheet: #ffffff;
+  --well: #f6f6f4;
+  --paper: #f0f0ed;
+  --paper-2: #e6e6e2;
+  --band: #e6e6e2;
+  --deep: #dadad5;
+  --ink: #141414;
+  --ink-2: #3b3b3b;
+  --ink-3: #5a5a58;
+  --rule: #c6c6c1;
+  --hair: #dfdfdb;
+
+  --data: #3d3d3b;
+  --data-mid: #8f8f8b;
+  --data-light: #d8d8d4;
+  --data-wash: #ecece8;
+
+  --shade: color-mix(in srgb, var(--ink) 5.5%, transparent);
+  --shade-2: color-mix(in srgb, var(--ink) 2.6%, transparent);
+
+  --signal: #e21833;
+  --signal-ink: #b8122a;
+  --signal-pale: #fdeaec;
+
+  --gold: #ffd200;
+  --focus: #1f49ad;
+
+  --plate: #121212;
+  --plate-2: #1b1b1b;
+  --plate-3: #262626;
+  --plate-rule: #3a3a37;
+  --plate-ink: #f3f3f0;
+  --plate-ink-2: #c4c4bf;
+  --plate-ink-3: #97978f;
+  --lit: #ffd200;
+  --lit-ink: #141414;
+
+  --src-acs: #1f49ad;
+  --src-tiger: #1b9bbb;
+  --src-roll: #2e871d;
+  --src-county: #dc9b18;
+  --src-sunbiz: #a13668;
+
+  --src-acs-plate: #7aa5f5;
+  --src-tiger-plate: #56c8e2;
+  --src-roll-plate: #78c75a;
+  --src-county-plate: #f2b941;
+  --src-sunbiz-plate: #e879a8;
+
+  --src-acs-wash: #e3eaf8;
+  --src-tiger-wash: #dff2f6;
+  --src-roll-wash: #e3f1df;
+  --src-county-wash: #fbf0d6;
+  --src-sunbiz-wash: #f6e3ec;
+
+  --good: #1f7a34;
+  --warn: #955405;
+  --stop: #b3261e;
+
+  --gutter: clamp(1.125rem, 0.4rem + 3.4vw, 4.5rem);
+  --rail: 0px;
+  --max: 92rem;
+  --measure: 38rem;
+  --topbar: 3.25rem;
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 420ms;
+}
+
+@media (min-width: 1100px) {
+  :root {
+    --rail: 4.25rem;
+    --topbar: 0px;
+  }
+}
+
+@media (min-width: 1360px) and (min-height: 640px) {
+  :root {
+    --rail: 15rem;
+  }
+}
+
+.plate {
+  --surface: var(--plate);
+  --surface-2: var(--plate-2);
+  --text: var(--plate-ink);
+  --text-2: var(--plate-ink-2);
+  --text-3: var(--plate-ink-3);
+  --line: var(--plate-rule);
+  --line-2: #2b2b29;
+  --mark: var(--lit);
+  --c-acs: var(--src-acs-plate);
+  --c-tiger: var(--src-tiger-plate);
+  --c-roll: var(--src-roll-plate);
+  --c-county: var(--src-county-plate);
+  --c-sunbiz: var(--src-sunbiz-plate);
+  --bg: var(--plate);
+  --shade: color-mix(in srgb, var(--plate-ink) 8%, transparent);
+  --shade-2: color-mix(in srgb, var(--plate-ink) 4%, transparent);
+  color-scheme: dark;
+  background: var(--plate);
+  color: var(--plate-ink);
+}
+
+.tone-band {
+  --bg: var(--band);
+  --surface: var(--band);
+  --hair: #cfcfca;
+  --rule: #b6b6b1;
+  --line: var(--rule);
+  --line-2: var(--hair);
+  background: var(--band);
+}
+
+.fig:not(.plate),
+.tone-sheet {
+  --bg: var(--sheet);
+  --hair: #dfdfdb;
+  --rule: #c6c6c1;
+  --line: var(--rule);
+  --line-2: var(--hair);
+}
+:root,
+.paper {
+
+  --bg: var(--paper);
+  --surface: var(--paper);
+  --surface-2: var(--sheet);
+  --text: var(--ink);
+  --text-2: var(--ink-2);
+  --text-3: var(--ink-3);
+  --line: var(--rule);
+  --line-2: var(--hair);
+  --mark: var(--signal);
+  --c-acs: var(--src-acs);
+  --c-tiger: var(--src-tiger);
+  --c-roll: var(--src-roll);
+  --c-county: var(--src-county);
+  --c-sunbiz: var(--src-sunbiz);
+}
+.paper {
+  color-scheme: light;
+  background: var(--paper);
+  color: var(--ink);
+}

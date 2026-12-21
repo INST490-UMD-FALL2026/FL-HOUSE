@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>FL-HOUSE</title>
+<script>
+var p = location.pathname, i = p.indexOf("/workspace");
+var root = i >= 0 ? p.slice(0, i) : p.replace(/\/[^\/]*$/, "");
+location.replace(root + "/workspace/" + location.search + location.hash);
+</script>
+</head><body></body></html>

@@ -1,0 +1,430 @@
+.howto {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  border: 1px solid var(--rule);
+  background: var(--sheet);
+  counter-reset: howto;
+}
+.howto > li {
+  position: relative;
+  padding: 0.9rem 1.1rem 1rem 3rem;
+  border-left: 1px solid var(--hair);
+  font-size: var(--t-small);
+  line-height: 1.45;
+  color: var(--ink-2);
+  counter-increment: howto;
+}
+.howto > li:first-child {
+  border-left: 0;
+}
+.howto > li::before {
+  content: counter(howto);
+  position: absolute;
+  left: 1rem;
+  top: 0.85rem;
+  display: grid;
+  place-items: center;
+  width: 1.35rem;
+  height: 1.35rem;
+  background: var(--ink);
+  color: var(--sheet);
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+.howto b {
+  display: block;
+  color: var(--ink);
+}
+.atlas .fig-tools .field select {
+  min-width: 7rem;
+}
+.atlas-layer select {
+  min-width: 17rem;
+}
+.atlas-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7.6fr) minmax(17.5rem, 4.4fr);
+  gap: 1.5rem 2rem;
+  align-items: start;
+}
+.atlas-map {
+  display: grid;
+  gap: 0.75rem;
+  min-width: 0;
+}
+.atlas-export {
+  gap: 0.5rem;
+}
+.atlas-read {
+  --bg: var(--well);
+  display: grid;
+  gap: 0.6rem;
+  align-content: start;
+  padding: 1.1rem 1.25rem 1.25rem;
+  background: var(--well);
+  border: 1px solid var(--hair);
+  border-top: 2px solid var(--ink);
+  min-width: 0;
+}
+
+.trecords {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem 2rem;
+  align-items: start;
+  margin-top: 1.5rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--ink);
+  min-width: 0;
+}
+@media (min-width: 1100px) {
+  .trecords {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  }
+}
+.trecords-list {
+  display: grid;
+  gap: 0.75rem;
+  min-width: 0;
+}
+.trecords-detail {
+  min-width: 0;
+}
+.trecords-open {
+  display: inline-block;
+  margin: 0.2rem 0 0.1rem 0.5rem;
+  vertical-align: 0.08em;
+}
+.trecords-detail .peek {
+  margin: 0;
+}
+.trecords-hint {
+  display: grid;
+  gap: 0.4rem;
+  align-content: center;
+  min-height: 11rem;
+  padding: 1.25rem 1.4rem;
+  border: 1px dashed var(--rule);
+  background: var(--well);
+  color: var(--ink-2);
+}
+.trecords-hint .small {
+  max-width: 30rem;
+}
+.trecords-head {
+  display: grid;
+  gap: 0.6rem;
+}
+.trecords-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid var(--hair);
+  background: var(--well);
+}
+.trecords-stats > div {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.7rem 0.9rem 0.75rem;
+}
+.trecords-stats > div + div {
+  border-left: 1px solid var(--hair);
+}
+.trecords-stats .bignum {
+  font-size: clamp(1.6rem, 1.2rem + 1.2vw, 2.3rem);
+}
+.trecords-stats dt {
+  font-size: var(--t-small);
+  font-weight: 600;
+  line-height: 1.3;
+}
+.trecords .pager {
+  margin-top: 0;
+}
+.atlas-empty {
+  display: grid;
+  gap: 0.6rem;
+  color: var(--ink-2);
+}
+.atlas-value {
+  margin-top: 0.4rem;
+  font-size: clamp(3rem, 2rem + 3vw, 4.6rem);
+}
+.atlas-value-what {
+  font-weight: 650;
+  line-height: 1.3;
+  max-width: 22rem;
+}
+.atlas-kv {
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  margin-top: 0.4rem;
+  border-top: 1px solid var(--ink);
+}
+
+.atlas-plain {
+  padding: 0.6rem 0.8rem 0.65rem;
+  background: var(--sheet);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--signal);
+  font-size: var(--t-small);
+  line-height: 1.45;
+}
+
+.atlas-term {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--ink-3);
+}
+.atlas-gloss {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--ink-3);
+}
+.atlas-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+.ibar {
+  display: block;
+  width: 100%;
+  max-width: 16rem;
+  margin-top: 0.35rem;
+}
+.ibar-range,
+.pinned .tbl th[scope="row"],
+.pinned .tbl tbody th {
+  white-space: nowrap;
+}
+.pinned-range {
+  stroke: var(--ink);
+  stroke-width: 2;
+}
+.ibar-cap,
+.pinned-cap {
+  stroke: var(--ink);
+  stroke-width: 2;
+}
+.ibar-arrow {
+  fill: var(--ink);
+}
+.ibar-dot,
+.pinned-dot {
+  fill: var(--data);
+  stroke: var(--sheet);
+  stroke-width: 2;
+}
+.pinned-row.is-selected .pinned-dot {
+  fill: var(--signal);
+}
+.spread-names {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--ink);
+}
+@media (max-width: 980px) {
+  .atlas-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .atlas-read {
+    margin-top: 0.25rem;
+  }
+  .atlas-layer select {
+    min-width: 0;
+  }
+}
+.pinned-empty {
+  display: grid;
+  gap: 0.3rem;
+  padding: 0.9rem 1rem;
+  border: 1px dashed var(--rule);
+  color: var(--ink-2);
+}
+.pinned svg {
+  display: block;
+  margin-bottom: 0.75rem;
+}
+.tract-table {
+  border-bottom: 1px solid var(--hair);
+}
+.tract-table-scroll {
+  margin-top: 0.75rem;
+}
+
+.scatter-plot svg,
+.ranking-plot svg,
+.space-plot svg {
+  display: block;
+  overflow: visible;
+}
+.scatter-dot {
+  fill: var(--data);
+  fill-opacity: 0.75;
+  stroke: var(--sheet);
+  stroke-width: 1.5;
+  cursor: pointer;
+}
+.scatter-dot:hover {
+  fill-opacity: 1;
+  stroke: var(--ink);
+}
+.scatter-dot.is-selected {
+  fill: var(--signal);
+  fill-opacity: 1;
+  stroke: var(--ink);
+}
+
+.ranking-line {
+  fill: none;
+  stroke: #a9a9a5;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  cursor: pointer;
+  pointer-events: stroke;
+}
+.ranking-line:hover {
+  stroke: var(--ink);
+}
+.ranking-line.is-focus {
+  stroke: var(--ink);
+  stroke-width: 2.5;
+  pointer-events: none;
+}
+.ranking-line.is-selected {
+  stroke: var(--signal);
+}
+.ranking-dot {
+  fill: var(--ink);
+  stroke: var(--sheet);
+  stroke-width: 2;
+}
+.ranking-dot.is-selected {
+  fill: var(--signal);
+}
+.ranking-cut {
+  stroke: var(--ink);
+  stroke-width: 1;
+  stroke-dasharray: 4 4;
+}
+.ranking-label {
+  cursor: pointer;
+}
+.ranking-label.is-focus {
+  fill: var(--ink);
+  font-weight: 600;
+}
+.ranking-plain {
+  font-size: 11.5px;
+  fill: var(--ink-2);
+}
+.ranking-result {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8rem;
+  padding: 0.7rem 0.9rem 0.8rem;
+  background: var(--sheet);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--signal);
+}
+.ranking-result .bignum {
+  font-size: clamp(2.2rem, 1.6rem + 1.6vw, 3.1rem);
+}
+.ranking-result span {
+  font-weight: 650;
+  line-height: 1.3;
+}
+.ranking-facts {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 1.5rem clamp(1.5rem, 4vw, 4rem);
+  margin-top: 1.75rem;
+}
+.ranking-facts > div {
+  display: grid;
+  gap: 0.7rem;
+  align-content: start;
+  min-width: 0;
+}
+@media (max-width: 900px) {
+  .ranking-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  font-size: var(--t-small);
+}
+.chip {
+  appearance: none;
+  min-height: 1.9rem;
+  padding: 0.15rem 0.55rem;
+  border: 1px solid var(--rule);
+  background: var(--sheet);
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+.chip:hover {
+  border-color: var(--ink);
+}
+.chip-id {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--ink-3);
+}
+.chip[aria-pressed="true"] {
+  border-color: var(--signal);
+  background: var(--signal-pale);
+}
+
+.space-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+.space-key {
+  align-self: center;
+  max-width: 26rem;
+}
+.space-key .kv {
+  margin-top: 0.5rem;
+}
+.space-key-tract {
+  margin-top: 1.5rem;
+}
+@media (min-width: 1000px) {
+  .space-grid {
+    grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+}
+.space-point circle {
+  fill: var(--data);
+  fill-opacity: 0.8;
+  stroke: var(--sheet);
+  stroke-width: 1.5;
+  cursor: pointer;
+}
+.space-stem {
+  stroke: var(--data);
+  stroke-opacity: 0.3;
+  stroke-width: 1;
+}
+.space-point:hover circle {
+  stroke: var(--ink);
+}
+.space-point.is-selected circle {
+  fill: var(--signal);
+  fill-opacity: 1;
+  stroke: var(--ink);
+}
+.space-point.is-selected .space-stem {
+  stroke: var(--signal);
+  stroke-opacity: 1;
+}

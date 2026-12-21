@@ -1,0 +1,13 @@
+{
+  "bytes": 29573563,
+  "etag": "\"{6A323D9F-EC67-470F-BE6C-FC0A90E3260A},3\"",
+  "filename": "duval_nal_2026.zip",
+  "http_status": 200,
+  "last_modified": "Tue, 29 Sep 2026 13:51:22 GMT",
+  "retrieved_at": "2026-11-10T03:13:13.783126+00:00",
+  "sha256": "aa6d3d89e2d47dba042077433e3b869d32f1df21fcbbb0defc93a7b1c2f6d896",
+  "skipped": false,
+  "snapshot_dir": "project/data/raw/dor-nal-duval/2026-11-10",
+  "source_id": "dor-nal-duval",
+  "url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Tax%20Roll%20Data%20Files/NAL/2026F/Duval%2026%20Final%20NAL%202026.zip"
+}

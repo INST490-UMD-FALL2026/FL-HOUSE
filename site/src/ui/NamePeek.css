@@ -1,0 +1,62 @@
+.peek {
+  --bg: var(--well);
+  display: grid;
+  gap: 0.9rem;
+  margin: 1rem 0 0.5rem;
+  padding: 1rem 1.1rem 1.1rem;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--signal);
+  background: var(--well);
+  scroll-margin-block: 1.25rem;
+  animation: peek-in 320ms var(--ease-out) both;
+  min-width: 0;
+}
+.peek:focus {
+  outline: none;
+}
+@keyframes peek-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+.peek-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+.peek-head .named-name {
+  margin-top: 0.2rem;
+}
+.peek .btn {
+  background: var(--sheet);
+}
+.peek .btn:hover:not(:disabled) {
+  background: var(--text);
+}
+.peek .btn.quiet:hover:not(:disabled) {
+  background: var(--sheet);
+}
+
+.tbl tr.peek-row > td {
+  padding: 0 0 0.5rem;
+  background: none;
+  border-bottom: 1px solid var(--text);
+}
+.tbl tr.peek-row .peek {
+  margin-top: 0;
+
+  position: sticky;
+  left: 0;
+  max-width: calc(100vw - 2 * var(--gutter) - var(--rail) - 2.25rem);
+}
+.named-map {
+  display: grid;
+  gap: 0.4rem;
+  min-width: 0;
+}
+.named-key {
+  margin-top: 0.1rem;
+}

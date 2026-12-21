@@ -1,0 +1,13 @@
+{
+  "bytes": 8067861,
+  "etag": "\"{40CC4727-D559-4BCF-87A8-C03BA88E088C},3\"",
+  "filename": "leon_nal_2026.zip",
+  "http_status": 200,
+  "last_modified": "Wed, 14 Oct 2026 12:36:44 GMT",
+  "retrieved_at": "2026-11-10T03:13:18.169084+00:00",
+  "sha256": "25e94fa001b1857df891aaac5cd8e4c042817f021e98cd96f7e2f1efda4f56c9",
+  "skipped": false,
+  "snapshot_dir": "project/data/raw/dor-nal-leon/2026-11-10",
+  "source_id": "dor-nal-leon",
+  "url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Tax%20Roll%20Data%20Files/NAL/2026F/Leon%2047%20Final%20NAL%202026.zip"
+}

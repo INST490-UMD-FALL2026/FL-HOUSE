@@ -1,0 +1,32 @@
+{
+  "schema_version": "investigation-v1",
+  "source": "app/data/investigation.json",
+  "wire_encoding": "groups, holdings, joint_cells, group_cells, registry_candidates and relationships are lossless {columns,rows} tables. Their counts fields and groups.counties values use encoding.count_columns arrays. decode.js restores the object shape described below. Other sections remain objects/arrays. All rows are included.",
+  "scope": "Every parcel in this build is counted in the coverage totals; only parcels that meet the working housing definition are used in the ownership and rental analysis.",
+  "sections": {
+    "meta": "Pinned build/workspace hash, capture/transform hashes, source snapshots, rules and limits.",
+    "counties": "Array: county, counts, owner_types, rental_statuses, use_code_counts, tier_counts.",
+    "tracts": "All 298 rows: tract_geoid, county, context (full ACS and summary record as built), counts (actual source parcel counts), owner_types, rental_statuses, use_code_counts, tier_counts, public_group_count.",
+    "geo": "GeoJSON FeatureCollection, unchanged from the build.",
+    "groups": "All public recorded-name groups: id, name, owner_type, counts, counties (county=>counts), use_code_counts, rental_statuses, tier_counts, registry_statuses, unmapped_housing_parcels. Counts always distinguish parcels from units.",
+    "holdings": "Sparse rows: group_id, county, tract_geoid (nullable), counts. Sum rows to form a complete portfolio; unmapped tracts are retained.",
+    "joint_cells": "Sparse rows: county, tract_geoid (nullable), owner_type, rental_status, use_code, tier, counts. All housing parcels occur in exactly one cell.",
+    "group_cells": "Sparse rows: group_id, county, tract_geoid, owner_type, rental_status, use_code, tier, counts. Use these joint cells for combined portfolio filters; do not multiply marginal distributions.",
+    "registry_candidates": "Only candidates referenced by public group relationships: id, registry_number, name (nullable under public-name policy), status, filing_type, snapshot_id.",
+    "relationships": "Recorded-name group to unique registry candidate only: group_id, candidate_id, match_status, method, rules_version, confidence_label, parcel_count, tier_counts. Never parent/subsidiary/control edges.",
+    "coverage": "County and pooled reconciliations, unmapped GEOIDs, public-name policy exclusions and duplicate accounting. No groups silently omitted."
+  },
+  "counts": {
+    "all_parcels": "All source parcel records in this scope, irrespective of housing membership.",
+    "housing_parcels": "Included working-definition housing parcels; ownership/rental denominator.",
+    "nonhousing_parcels": "Source housing_membership=no.",
+    "unknown_membership_parcels": "Source housing_membership=unknown; excluded from housing denominator.",
+    "housing_units_known_sum": "Sum of non-null source units on included housing parcels. Not households, occupied units, rented units or a complete total when units are missing.",
+    "housing_units_missing_parcels": "Included housing parcels whose source unit count is null.",
+    "housing_units_zero_parcels": "Included housing parcels with a recorded zero unit count. Retained, not imputed."
+  },
+  "public_name_policy": "An owner is treated as an organization only when the name has a clear business suffix or matches a government or other-organization pattern, and the recorded owner_type agrees. Individuals, trusts and estates, unknown or withheld names, and all addresses are left out. other_organization does not mean a certified nonprofit.",
+  "group_definition": "Same cleaned-name match_key and allowed owner type in both counties. The stable ID identifies this recorded-name group, not a confirmed legal entity or corporate family.",
+  "relationship_definition": "Owner link from an exact match on the cleaned name; unique means one registry match was found, not a confirmed identity or the true (beneficial) owner.",
+  "filters": "Use joint_cells and group_cells for combined filters. Holdings are unfiltered totals. ACS context is tract-level and is not recalculated when parcel filters change."
+}

@@ -1,0 +1,37 @@
+{
+ "build_id": "2026-11-10-dor-2026f",
+ "tables": {
+  "parcel": {
+   "rows": 515892,
+   "semantic_sha256": "8827efee694d33384c5e5dd25ba375be443799691d957d471569778c53e9d4aa"
+  },
+  "owner_observation": {
+   "rows": 0,
+   "semantic_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "exception": {
+   "rows": 29710,
+   "semantic_sha256": "2706871e8e087e8e8c50b7e753095ca10563e75aa53a2b787960c76d35fd2c17"
+  },
+  "snapshot": {
+   "rows": 4,
+   "semantic_sha256": "d3e8130abbadd6ca20698a8f10da40d1ace20607998cd990fa0a831932cffbde"
+  },
+  "entity_candidate": {
+   "rows": 23552,
+   "semantic_sha256": "92dbb806f00c5fef2ed4738e95493b75b651a04403ebffd7519139190b4f69c2"
+  },
+  "owner_link": {
+   "rows": 95703,
+   "semantic_sha256": "3fa66a821402113ea7b381331a21ce72c6499693b0ba767c49ace3d64d5ef425"
+  },
+  "tract_acs": {
+   "rows": 298,
+   "semantic_sha256": "16fb21170e19471e171bb052f84d5730eb9f6298c8f3fcde9787edef8b1d77c4"
+  },
+  "tract_burden": {
+   "rows": 298,
+   "semantic_sha256": "f410ce722d84940f7f1d8e3f2f6b0a0f71a1b77668ffe83333822905fcd9a020"
+  }
+ }
+}

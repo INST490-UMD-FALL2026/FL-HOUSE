@@ -1,0 +1,272 @@
+.locator {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.locator path {
+  vector-effect: non-scaling-stroke;
+}
+.locator-tract {
+  fill: #d2d2ce;
+  stroke: var(--sheet);
+  stroke-width: 0.7;
+}
+.locator-here {
+  fill: var(--signal);
+  stroke: var(--ink);
+  stroke-width: 1;
+}
+.locator-ring {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.2;
+}
+.locator-lead {
+  stroke: var(--ink);
+  stroke-width: 1.2;
+}
+.locator-north {
+  font-family: var(--sans);
+  font-size: 8px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  fill: var(--ink-3);
+}
+
+.ax-text {
+  font-family: var(--sans);
+  font-size: 11px;
+  fill: var(--ink-3);
+}
+.ax-line {
+  stroke: var(--rule);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.plot-well {
+  fill: var(--well);
+}
+.ax-strong {
+  stroke: var(--ink);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.an-text {
+  font-family: var(--sans);
+  font-size: 13px;
+  fill: var(--ink);
+}
+.an-strong {
+  font-weight: 650;
+}
+.an-halo {
+  paint-order: stroke;
+  stroke: var(--sheet);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+.tip {
+  position: absolute;
+  z-index: 5;
+  pointer-events: none;
+  min-width: 9rem;
+  max-width: 17rem;
+  padding: 0.5rem 0.65rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  transform: translate(-50%, calc(-100% - 12px));
+}
+.tip b {
+  display: block;
+  font-weight: 650;
+}
+.tip span {
+  display: block;
+  color: #d0d0cb;
+}
+
+.pmap {
+  position: relative;
+  width: 100%;
+}
+.pmap svg {
+  display: block;
+  touch-action: pan-y;
+}
+.pmap svg.is-zoomed {
+  cursor: grab;
+  touch-action: none;
+}
+.pmap path {
+  vector-effect: non-scaling-stroke;
+}
+.pmap-tract {
+  fill: #f2f2f0;
+  stroke: var(--ink-3);
+  stroke-width: 1;
+  stroke-dasharray: 5 4;
+}
+.pmap-parcel {
+  fill: var(--data-wash);
+  stroke: var(--data-mid);
+  stroke-width: 0.8;
+  cursor: pointer;
+  transition: fill 160ms;
+}
+.pmap-parcel:hover {
+  fill: var(--data-light);
+}
+.pmap-parcel.is-selected {
+  fill: var(--signal);
+  stroke: var(--ink);
+  stroke-width: 1;
+  cursor: default;
+}
+.pmap-north path {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.2;
+}
+.pmap-north text {
+  font-family: var(--sans);
+  font-size: 10px;
+  fill: var(--ink);
+}
+
+.choro {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: var(--well);
+  border: 1px solid var(--line-2);
+}
+.choro svg {
+  display: block;
+  touch-action: pan-y;
+  cursor: default;
+}
+.choro svg.is-zoomed {
+  cursor: grab;
+  touch-action: none;
+}
+.choro-tract {
+  stroke: #ffffff;
+  stroke-width: 0.8;
+  vector-effect: non-scaling-stroke;
+  cursor: pointer;
+}
+.choro-tract:hover {
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+.choro-tract.is-static {
+  cursor: default;
+}
+.choro-tract.is-static:hover:not(.is-selected) {
+  stroke: #ffffff;
+  stroke-width: 0.8;
+}
+
+.choro-tract.is-pinned {
+  stroke: var(--gold);
+  stroke-width: 2.5;
+}
+.choro-casing.is-pin {
+  stroke: var(--ink);
+  stroke-width: 5;
+}
+.choro-tract.is-selected {
+  stroke: var(--signal);
+  stroke-width: 3;
+}
+.choro-casing {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 6;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.map-ctl {
+  position: absolute;
+  left: 0.6rem;
+  bottom: 0.6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  pointer-events: none;
+}
+.map-hint {
+  padding: 0.2rem 0.5rem;
+  background: color-mix(in srgb, var(--sheet) 88%, transparent);
+  font-size: 0.75rem;
+  line-height: 1.3;
+  color: var(--ink-2);
+}
+.map-reset {
+  appearance: none;
+  pointer-events: auto;
+  min-height: 2rem;
+  padding: 0.2rem 0.65rem;
+  border: 1px solid var(--ink);
+  background: var(--sheet);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.map-reset:hover {
+  background: var(--ink);
+  color: var(--sheet);
+}
+.choro:focus-visible,
+.pmap:focus-visible {
+  outline-offset: 2px;
+}
+
+.ramp {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1.1rem;
+  font-size: 0.8125rem;
+  color: var(--ink-2);
+}
+.ramp-scale {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+}
+.ramp-scale i {
+  width: 9rem;
+  height: 0.7rem;
+  border: 1px solid var(--rule);
+}
+.ramp-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.ramp-none {
+  width: 0.8rem;
+  height: 0.8rem;
+  border: 1px solid var(--rule);
+  background: repeating-linear-gradient(45deg, #ffffff 0 3px, #9c9c98 3px 4px);
+}
+.ramp-selected {
+  width: 0.8rem;
+  height: 0.8rem;
+  border: 3px solid var(--signal);
+}
+.ramp-pinned {
+  width: 0.8rem;
+  height: 0.8rem;
+  border: 2px solid var(--gold);
+  outline: 1.5px solid var(--ink);
+  outline-offset: 0;
+}

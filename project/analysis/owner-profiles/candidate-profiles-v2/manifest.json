@@ -1,0 +1,19 @@
+{
+  "status": "saved_output",
+  "source_sha256": "4642c0e987aa04a7455a9cb315e95b63a5ad06dea9d3788e4376bc83d69a1a04",
+  "builder_sha256": "a90b28e7892bc09d64e089e83ea57f3a8e7905e0d661725b4bf6d6863e1a9fd7",
+  "files_sha256": {
+    "profiles.csv": "e42c59390130032dcb6d4c27b5a47c2d6339947ef2011408e5995c9d23b71ba7",
+    "profiles.json": "c7672b64722e38bea990f03e9d26ba3ecb80401b926fb2df72efb60abe8f8e0b"
+  },
+  "profiles": 50,
+  "limits": [
+    "Ranked only among allowed public recorded-name organization groups, not all owners or verified corporate families.",
+    "Primary rank counts included housing parcels within one county, including unmapped records; known-unit rank is a separate contrast.",
+    "Names are the state (DOR) roll names after standard cleaning. Cut-off names and cleaning can merge or split owners.",
+    "Recorded units are known source counts, not occupied homes, rentals or ACS households; missing units limit unit comparisons.",
+    "Registry matches and wider link counts are leads, not legal identity, control, local membership or portfolios that can be added together.",
+    "Personal, trust or estate, unknown and withheld names are left out of the list but still count in totals.",
+    "These profiles don't show control between related companies, purchase history or rental status."
+  ]
+}

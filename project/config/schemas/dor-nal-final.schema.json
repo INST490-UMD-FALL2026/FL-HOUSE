@@ -1,0 +1,3444 @@
+{
+  "name": "dor-nal-final",
+  "title": "Florida DOR NAL final 2026 (167 columns)",
+  "x-product": "DOR PTO Data Portal, Tax Roll Data Files/NAL/<year><P|F>/<County> <NN> <Preliminary|Final> NAL <year>.zip",
+  "x-format": "csv",
+  "x-encoding": "ascii (measured: no bytes above 0x7F); CRLF line ends; header row",
+  "x-vintage-profiled": "Duval 2026F NAL26F202601.csv, published 2026-09-29",
+  "x-quoting": "quoting is fixed per column, not per value: text and code columns are double-quoted, numeric columns (including OWN_ZIPCD, PHY_ZIPCD, SEC, CO_NO, IMP_QUAL, DISTR_CD, MULTI_PAR_SAL1/2, VI_CD1) are not; see x-csv-quoted per field",
+  "primaryKey": [
+    "PARCEL_ID"
+  ],
+  "fields": [
+    {
+      "name": "CO_NO",
+      "type": "string",
+      "description": "County Number; County number (26 Duval, 47 Leon); unquoted in the CSV",
+      "x-observed-max-length": 2,
+      "x-position": 1,
+      "x-guide": {
+        "field": 1,
+        "column": "A",
+        "title": "County Number",
+        "length": "This entry has a fixed length and should appear as a two-digit number."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023,
+        "leon_values": {
+          "47": 111379
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "PARCEL_ID",
+      "type": "string",
+      "description": "Parcel Identification Code; Parcel key; Duval 11 chars (##########R), Leon 13 chars with significant spaces; read as text",
+      "x-observed-max-length": 13,
+      "x-position": 2,
+      "x-guide": {
+        "field": 2,
+        "column": "B",
+        "title": "Parcel Identification Code",
+        "length": "This entry has a variable length and can contain up to 26 alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "FILE_T",
+      "type": "string",
+      "description": "File (Roll) Type",
+      "x-observed-max-length": 1,
+      "x-position": 3,
+      "x-guide": {
+        "field": 3,
+        "column": "C",
+        "title": "File (Roll) Type",
+        "length": "This entry has a fixed length and should appear as the character \u201cR\u201d to designate that the data relates to real property."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023,
+        "leon_values": {
+          "R": 111379
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "ASMNT_YR",
+      "type": "integer",
+      "description": "Assessment Year",
+      "x-position": 4,
+      "x-guide": {
+        "field": 4,
+        "column": "D",
+        "title": "Assessment Year",
+        "length": "This entry has a fixed length and should appear as a four-digit number."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023,
+        "leon_values": {
+          "2026": 111379
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "BAS_STRT",
+      "type": "string",
+      "description": "Basic Stratum",
+      "x-observed-max-length": 2,
+      "x-position": 5,
+      "x-guide": {
+        "field": 5,
+        "column": "E",
+        "title": "Basic Stratum",
+        "length": "This entry has a fixed length and should appear as a two-digit number."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 396016,
+        "leon_leading_zero": 107594,
+        "duval_leading_zero": 387033,
+        "leon_values": {
+          "01": 86629,
+          "04": 9478,
+          "06": 5284,
+          "10": 2485,
+          "02": 2356,
+          "05": 1596,
+          "13": 1300,
+          "03": 1196,
+          "07": 711,
+          "09": 344
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "ATV_STRT",
+      "type": "string",
+      "description": "Active Stratum; Active stratum; quoted in the NAL, unquoted in the SDF",
+      "x-observed-max-length": 1,
+      "x-position": 6,
+      "x-guide": {
+        "field": 6,
+        "column": "F",
+        "title": "Active Stratum",
+        "length": "This entry has a fixed length and should appear as a one-digit number."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 107250,
+        "duval_nonblank": 386768,
+        "leon_values": {
+          "1": 86629,
+          "8": 15337,
+          "6": 5284
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "GRP_NO",
+      "type": "string",
+      "description": "Group Number; Group number; quoted in the NAL, unquoted in the SDF",
+      "x-observed-max-length": 1,
+      "x-position": 7,
+      "x-guide": {
+        "field": 7,
+        "column": "G",
+        "title": "Group Number",
+        "length": "This entry has a fixed length and should appear as a one-digit number."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 107250,
+        "duval_nonblank": 386768,
+        "leon_values": {
+          "1": 39052,
+          "5": 22333,
+          "2": 22195,
+          "3": 15249,
+          "4": 8419,
+          "6": 2
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "DOR_UC",
+      "type": "string",
+      "description": "DOR Land Use Code; 3-digit DOR land use code; keep leading zeros; FL-HOUSE housing = 001-005, 008",
+      "x-observed-max-length": 3,
+      "x-position": 8,
+      "x-guide": {
+        "field": 8,
+        "column": "H",
+        "title": "DOR Land Use Code",
+        "length": "This entry has a fixed length and should appear as a three-digit number ranging from 000 through 099."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023,
+        "leon_leading_zero": 111379,
+        "duval_leading_zero": 404023
+      },
+      "x-status": "measured",
+      "x-code-table": "../reference-docs/florida-dor-tax-roll-files/2026_NAL_SDF_NAP_Users_Guide.md#dor-land-use-codes-dor_uc-nal-field-8-sdf-field-6-parsed"
+    },
+    {
+      "name": "PA_UC",
+      "type": "string",
+      "description": "Property Appraiser Land Use Code",
+      "x-observed-max-length": 2,
+      "x-position": 9,
+      "x-guide": {
+        "field": 9,
+        "column": "I",
+        "title": "Property Appraiser Land Use Code",
+        "length": "This entry has a fixed length and should appear as a two-digit number."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023,
+        "leon_leading_zero": 111379,
+        "duval_leading_zero": 383360,
+        "leon_values": {
+          "00": 100104,
+          "07": 10208,
+          "02": 345,
+          "01": 195,
+          "05": 189,
+          "04": 175,
+          "03": 133,
+          "09": 15,
+          "08": 8,
+          "06": 7
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "SPASS_CD",
+      "type": "string",
+      "description": "Special Assessment Code",
+      "x-position": 10,
+      "x-guide": {
+        "field": 10,
+        "column": "J",
+        "title": "Special Assessment Code",
+        "length": "This entry has a fixed length and should appear as a one-digit number."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "JV",
+      "type": "integer",
+      "description": "Just Value",
+      "x-position": 11,
+      "x-guide": {
+        "field": 11,
+        "column": "K",
+        "title": "Just Value",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "JV_CHNG",
+      "type": "integer",
+      "description": "Just Value Change",
+      "x-position": 12,
+      "x-guide": {
+        "field": 12,
+        "column": "L",
+        "title": "Just Value Change",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "JV_CHNG_CD",
+      "type": "integer",
+      "description": "Just Value Change Code",
+      "x-position": 13,
+      "x-guide": {
+        "field": 13,
+        "column": "M",
+        "title": "Just Value Change Code",
+        "length": "This entry has a fixed length and should appear as a two-digit number."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "AV_SD",
+      "type": "integer",
+      "description": "Assessed Value \u2013 School District",
+      "x-position": 14,
+      "x-guide": {
+        "field": 14,
+        "column": "N",
+        "title": "Assessed Value \u2013 School District",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "AV_NSD",
+      "type": "integer",
+      "description": "Assessed Value \u2013 Non-School District",
+      "x-position": 15,
+      "x-guide": {
+        "field": 15,
+        "column": "O",
+        "title": "Assessed Value \u2013 Non-School District",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "TV_SD",
+      "type": "integer",
+      "description": "Taxable Value \u2013 School District",
+      "x-position": 16,
+      "x-guide": {
+        "field": 16,
+        "column": "P",
+        "title": "Taxable Value \u2013 School District",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "TV_NSD",
+      "type": "integer",
+      "description": "Taxable Value \u2013 Non-School District",
+      "x-position": 17,
+      "x-guide": {
+        "field": 17,
+        "column": "Q",
+        "title": "Taxable Value \u2013 Non-School District",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "JV_HMSTD",
+      "type": "integer",
+      "description": "Just Value \u2013 Homestead Property; Just value of homestead property",
+      "x-position": 18,
+      "x-guide": {
+        "field": 18,
+        "column": "R",
+        "title": "Just Value \u2013 Homestead Property",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 58098,
+        "duval_nonblank": 212984
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "AV_HMSTD",
+      "type": "integer",
+      "description": "Assessed Value \u2013 Homestead Property",
+      "x-position": 19,
+      "x-guide": {
+        "field": 19,
+        "column": "S",
+        "title": "Assessed Value \u2013 Homestead Property",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 58098,
+        "duval_nonblank": 212984
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "JV_NON_HMSTD_RESD",
+      "type": "integer",
+      "description": "Just Value \u2013 Non-Homestead Residential Property",
+      "x-position": 20,
+      "x-guide": {
+        "field": 20,
+        "column": "T",
+        "title": "Just Value \u2013 Non-Homestead Residential Property",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 41498,
+        "duval_nonblank": 150788
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "AV_NON_HMSTD_RESD",
+      "type": "integer",
+      "description": "Assessed Value \u2013 Non-Homestead Residential Property",
+      "x-position": 21,
+      "x-guide": {
+        "field": 21,
+        "column": "U",
+        "title": "Assessed Value \u2013 Non-Homestead Residential Property",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 41498,
+        "duval_nonblank": 150788
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "JV_RESD_NON_RESD",
+      "type": "integer",
+      "description": "Just Value \u2013 Residential and Non-Residential Property",
+      "x-position": 22,
+      "x-guide": {
+        "field": 22,
+        "column": "V",
+        "title": "Just Value \u2013 Residential and Non-Residential Property",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 12410,
+        "duval_nonblank": 35990
+      },
+      "x-status": "mismatch",
+      "x-mismatch": "guide spells it JV_RESD-NON_RESD"
+    },
+    {
+      "name": "AV_RESD_NON_RESD",
+      "type": "integer",
+      "description": "Assessed Value \u2013 Residential and Non-Residential Property",
+      "x-position": 23,
+      "x-guide": {
+        "field": 23,
+        "column": "W",
+        "title": "Assessed Value \u2013 Residential and Non-Residential Property",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 12410,
+        "duval_nonblank": 35990
+      },
+      "x-status": "mismatch",
+      "x-mismatch": "guide spells it AV_RESD-NON_RESD"
+    },
+    {
+      "name": "JV_CLASS_USE",
+      "type": "integer",
+      "description": "Just Value \u2013 Classified Use (Agricultural Land Value)",
+      "x-position": 24,
+      "x-guide": {
+        "field": 24,
+        "column": "X",
+        "title": "Just Value \u2013 Classified Use (Agricultural Land Value)",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 1511,
+        "duval_nonblank": 1433
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "AV_CLASS_USE",
+      "type": "integer",
+      "description": "Assessed Value \u2013 Classified Use (Agricultural Land Value)",
+      "x-position": 25,
+      "x-guide": {
+        "field": 25,
+        "column": "Y",
+        "title": "Assessed Value \u2013 Classified Use (Agricultural Land Value)",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 1511,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "JV_H2O_RECHRGE",
+      "type": "integer",
+      "description": "Just Value \u2013 High-water Recharge (Land Value)",
+      "x-position": 26,
+      "x-guide": {
+        "field": 26,
+        "column": "Z",
+        "title": "Just Value \u2013 High-water Recharge (Land Value)",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "AV_H2O_RECHRGE",
+      "type": "integer",
+      "description": "Assessed Value \u2013 High-water Recharge (Land Value)",
+      "x-position": 27,
+      "x-guide": {
+        "field": 27,
+        "column": "AA",
+        "title": "Assessed Value \u2013 High-water Recharge (Land Value)",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "JV_CONSRV_LND",
+      "type": "integer",
+      "description": "Just Value \u2013 Conservation Land",
+      "x-position": 28,
+      "x-guide": {
+        "field": 28,
+        "column": "AB",
+        "title": "Just Value \u2013 Conservation Land",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "AV_CONSRV_LND",
+      "type": "integer",
+      "description": "Assessed Value \u2013 Conservation Land",
+      "x-position": 29,
+      "x-guide": {
+        "field": 29,
+        "column": "AC",
+        "title": "Assessed Value \u2013 Conservation Land",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "JV_HIST_COM_PROP",
+      "type": "integer",
+      "description": "Just Value \u2013 Historic Commercial Property",
+      "x-position": 30,
+      "x-guide": {
+        "field": 30,
+        "column": "AD",
+        "title": "Just Value \u2013 Historic Commercial Property",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "AV_HIST_COM_PROP",
+      "type": "integer",
+      "description": "Assessed Value \u2013 Historic Commercial Property",
+      "x-position": 31,
+      "x-guide": {
+        "field": 31,
+        "column": "AE",
+        "title": "Assessed Value \u2013 Historic Commercial Property",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "JV_HIST_SIGNF",
+      "type": "integer",
+      "description": "Just Value \u2013 Historically Significant Property",
+      "x-position": 32,
+      "x-guide": {
+        "field": 32,
+        "column": "AF",
+        "title": "Just Value \u2013 Historically Significant Property",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "AV_HIST_SIGNF",
+      "type": "integer",
+      "description": "Assessed Value \u2013 Historically Significant Property",
+      "x-position": 33,
+      "x-guide": {
+        "field": 33,
+        "column": "AG",
+        "title": "Assessed Value \u2013 Historically Significant Property",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "JV_WRKNG_WTRFNT",
+      "type": "integer",
+      "description": "Just Value \u2013 Working Waterfront Property",
+      "x-position": 34,
+      "x-guide": {
+        "field": 34,
+        "column": "AH",
+        "title": "Just Value \u2013 Working Waterfront Property",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "AV_WRKNG_WTRFNT",
+      "type": "integer",
+      "description": "Assessed Value \u2013 Working Waterfront Property",
+      "x-position": 35,
+      "x-guide": {
+        "field": 35,
+        "column": "AI",
+        "title": "Assessed Value \u2013 Working Waterfront Property",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "NCONST_VAL",
+      "type": "integer",
+      "description": "New Construction Value",
+      "x-position": 36,
+      "x-guide": {
+        "field": 36,
+        "column": "AJ",
+        "title": "New Construction Value",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "DEL_VAL",
+      "type": "integer",
+      "description": "Deletion Value",
+      "x-position": 37,
+      "x-guide": {
+        "field": 37,
+        "column": "AK",
+        "title": "Deletion Value",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "PAR_SPLT",
+      "type": "string",
+      "description": "Parcel Split/Combine Flag",
+      "x-observed-max-length": 5,
+      "x-position": 38,
+      "x-guide": {
+        "field": 38,
+        "column": "AL",
+        "title": "Parcel Split/Combine Flag",
+        "length": "This entry has a fixed length and should appear as a five- digit number."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 145,
+        "duval_nonblank": 863,
+        "leon_values": {
+          "10326": 16,
+          "11225": 16,
+          "10526": 14,
+          "20326": 12,
+          "20126": 11,
+          "10126": 11,
+          "20526": 10,
+          "10226": 10,
+          "20426": 9,
+          "10626": 7,
+          "20626": 5,
+          "21225": 5,
+          "11125": 5,
+          "20226": 5,
+          "10426": 4,
+          "10425": 1,
+          "21025": 1,
+          "21125": 1,
+          "10125": 1,
+          "20125": 1
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "DISTR_CD",
+      "type": "string",
+      "description": "Disaster Code; Disaster code; unquoted with a leading zero ('03')",
+      "x-observed-max-length": 2,
+      "x-position": 39,
+      "x-guide": {
+        "field": 39,
+        "column": "AM",
+        "title": "Disaster Code"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 110,
+        "duval_nonblank": 0,
+        "leon_leading_zero": 110,
+        "leon_values": {
+          "03": 99,
+          "05": 6,
+          "02": 3,
+          "07": 2
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "DISTR_YR",
+      "type": "integer",
+      "description": "Disaster Year",
+      "x-position": 40,
+      "x-guide": {
+        "field": 40,
+        "column": "AN",
+        "title": "Disaster Year",
+        "length": "This entry has a fixed length and should appear as a four-digit number."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 110,
+        "duval_nonblank": 0,
+        "leon_values": {
+          "2024": 105,
+          "2025": 4,
+          "2023": 1
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "LND_VAL",
+      "type": "integer",
+      "description": "Land Value",
+      "x-position": 41,
+      "x-guide": {
+        "field": 41,
+        "column": "AO",
+        "title": "Land Value",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "LND_UNTS_CD",
+      "type": "string",
+      "description": "Land Unit Code",
+      "x-observed-max-length": 1,
+      "x-position": 42,
+      "x-guide": {
+        "field": 42,
+        "column": "AP",
+        "title": "Land Unit Code",
+        "length": "This entry has a fixed length and should appear as a one-digit number."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 111281,
+        "duval_nonblank": 404023,
+        "leon_values": {
+          "5": 90373,
+          "1": 14614,
+          "2": 5528,
+          "6": 766
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "NO_LND_UNTS",
+      "type": "integer",
+      "description": "Number of Land Units",
+      "x-position": 43,
+      "x-guide": {
+        "field": 43,
+        "column": "AQ",
+        "title": "Number of Land Units",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 110515,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "LND_SQFOOT",
+      "type": "integer",
+      "description": "Land Square Footage",
+      "x-position": 44,
+      "x-guide": {
+        "field": 44,
+        "column": "AR",
+        "title": "Land Square Footage",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "DT_LAST_INSPT",
+      "type": "string",
+      "description": "Date of Last Physical Inspection",
+      "x-observed-max-length": 4,
+      "x-position": 45,
+      "x-guide": {
+        "field": 45,
+        "column": "AS",
+        "title": "Date of Last Physical Inspection",
+        "length": "This entry has a fixed length and should appear as a four-digit number."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023,
+        "leon_leading_zero": 89644,
+        "duval_leading_zero": 384204
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "IMP_QUAL",
+      "type": "string",
+      "description": "Improvement Quality; Improvement quality code; unquoted and space-padded to 3 characters ('3  ')",
+      "x-observed-max-length": 3,
+      "x-position": 46,
+      "x-guide": {
+        "field": 46,
+        "column": "AT",
+        "title": "Improvement Quality",
+        "length": "This entry has a fixed length and should appear as a one-digit number."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 95426,
+        "duval_nonblank": 359127,
+        "leon_trailing_space": 95426,
+        "duval_trailing_space": 359127,
+        "leon_values": {
+          "3  ": 72811,
+          "4  ": 10438,
+          "2  ": 8301,
+          "1  ": 1969,
+          "5  ": 1729,
+          "6  ": 178
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "CONST_CLASS",
+      "type": "string",
+      "description": "Construction Class",
+      "x-observed-max-length": 1,
+      "x-position": 47,
+      "x-guide": {
+        "field": 47,
+        "column": "AU",
+        "title": "Construction Class",
+        "length": "This entry has a fixed length and should appear as a one-digit number."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 5974,
+        "duval_nonblank": 359129,
+        "leon_values": {
+          "4": 2364,
+          "3": 1986,
+          "5": 1423,
+          "2": 131,
+          "1": 70
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EFF_YR_BLT",
+      "type": "integer",
+      "description": "Effective Year Built",
+      "x-position": 48,
+      "x-guide": {
+        "field": 48,
+        "column": "AV",
+        "title": "Effective Year Built",
+        "length": "This entry has a fixed length and should appear as a four-digit number."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 95426,
+        "duval_nonblank": 359129
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "ACT_YR_BLT",
+      "type": "integer",
+      "description": "Actual Year Built",
+      "x-position": 49,
+      "x-guide": {
+        "field": 49,
+        "column": "AW",
+        "title": "Actual Year Built",
+        "length": "This entry has a fixed length and should appear as a four-digit number."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 95426,
+        "duval_nonblank": 359129
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "TOT_LVG_AREA",
+      "type": "integer",
+      "description": "Total Living or Usable Area",
+      "x-position": 50,
+      "x-guide": {
+        "field": 50,
+        "column": "AX",
+        "title": "Total Living or Usable Area",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 95420,
+        "duval_nonblank": 358477
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "NO_BULDNG",
+      "type": "integer",
+      "description": "Number of Buildings",
+      "x-position": 51,
+      "x-guide": {
+        "field": 51,
+        "column": "AY",
+        "title": "Number of Buildings",
+        "length": "This entry has a variable length and can contain up to four digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 91668,
+        "duval_nonblank": 359140
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "NO_RES_UNTS",
+      "type": "integer",
+      "description": "Number of Residential Units; Residential units; weight for 003/008 parcels",
+      "x-position": 52,
+      "x-guide": {
+        "field": 52,
+        "column": "AZ",
+        "title": "Number of Residential Units",
+        "length": "This entry has a variable length and can contain up to four digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 90659,
+        "duval_nonblank": 341353
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "SPEC_FEAT_VAL",
+      "type": "integer",
+      "description": "Special Feature Value",
+      "x-position": 53,
+      "x-guide": {
+        "field": 53,
+        "column": "BA",
+        "title": "Special Feature Value",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "MULTI_PAR_SAL1",
+      "type": "string",
+      "description": "Multi-Parcel Sale \u2013 Sale 1; Multi-parcel sale flag (D = same book/page); unquoted",
+      "x-observed-max-length": 1,
+      "x-position": 54,
+      "x-guide": {
+        "field": 54,
+        "column": "BB",
+        "title": "Multi-Parcel Sale \u2013 Sale 1",
+        "length": "This entry has a fixed length and should appear as a one-character alphanumeric entry."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 2277,
+        "duval_nonblank": 11055,
+        "leon_values": {
+          "D": 2277
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "QUAL_CD1",
+      "type": "string",
+      "description": "Qualification Code \u2013 Sale 1; Sale qualification code, 2 digits",
+      "x-observed-max-length": 2,
+      "x-position": 55,
+      "x-guide": {
+        "field": 55,
+        "column": "BC",
+        "title": "Qualification Code \u2013 Sale 1",
+        "length": "This entry has a fixed length and should appear as a two- digit number."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 13414,
+        "duval_nonblank": 51022,
+        "leon_leading_zero": 6074,
+        "duval_leading_zero": 24681,
+        "leon_values": {
+          "11": 6332,
+          "01": 5066,
+          "05": 798,
+          "30": 245,
+          "37": 222,
+          "03": 159,
+          "18": 111,
+          "40": 79,
+          "19": 75,
+          "98": 71,
+          "38": 66,
+          "02": 51,
+          "12": 42,
+          "17": 38,
+          "16": 30,
+          "99": 8,
+          "14": 7,
+          "43": 4,
+          "31": 3,
+          "41": 2,
+          "39": 2,
+          "35": 1,
+          "21": 1,
+          "36": 1
+        }
+      },
+      "x-status": "measured",
+      "x-code-table": "../reference-docs/florida-dor-tax-roll-files/2026_NAL_SDF_NAP_Users_Guide.md#sale-qualification-codes-qual_cd1qual_cd2-nal-fields-5565-sdf-qual_cd-parsed"
+    },
+    {
+      "name": "VI_CD1",
+      "type": "string",
+      "description": "Vacant/Improved Code \u2013 Sale 1; Vacant/improved code, sale 1; unquoted (VI_CD2 is quoted)",
+      "x-observed-max-length": 1,
+      "x-position": 56,
+      "x-guide": {
+        "field": 56,
+        "column": "BD",
+        "title": "Vacant/Improved Code \u2013 Sale 1",
+        "length": "This entry has a fixed length and should appear as a one-character alphanumeric entry."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 13414,
+        "duval_nonblank": 51022,
+        "leon_values": {
+          "I": 11444,
+          "V": 1970
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "SALE_PRC1",
+      "type": "integer",
+      "description": "Sale Price \u2013 Sale 1",
+      "x-position": 57,
+      "x-guide": {
+        "field": 57,
+        "column": "BE",
+        "title": "Sale Price \u2013 Sale 1",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 13414,
+        "duval_nonblank": 51022
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "SALE_YR1",
+      "type": "integer",
+      "description": "Sale Year \u2013 Sale 1",
+      "x-position": 58,
+      "x-guide": {
+        "field": 58,
+        "column": "BF",
+        "title": "Sale Year \u2013 Sale 1",
+        "length": "This entry has a fixed length and should appear as a four- digit number."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 13414,
+        "duval_nonblank": 51022,
+        "leon_values": {
+          "2025": 9357,
+          "2026": 4057
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "SALE_MO1",
+      "type": "string",
+      "description": "Sale Month \u2013 Sale 1; Sale month, 2 digits, quoted",
+      "x-observed-max-length": 2,
+      "x-position": 59,
+      "x-guide": {
+        "field": 59,
+        "column": "BG",
+        "title": "Sale Month \u2013 Sale 1",
+        "length": "This entry has a fixed length and should appear as a two-digit number if applicable."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 13414,
+        "duval_nonblank": 51022,
+        "leon_leading_zero": 10996,
+        "duval_leading_zero": 40335,
+        "leon_values": {
+          "05": 1600,
+          "03": 1583,
+          "04": 1578,
+          "06": 1301,
+          "02": 1258,
+          "01": 1231,
+          "12": 967,
+          "07": 900,
+          "10": 800,
+          "08": 793,
+          "09": 752,
+          "11": 651
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "OR_BOOK1",
+      "type": "string",
+      "description": "Official Record Book Number \u2013 Sale 1",
+      "x-observed-max-length": 5,
+      "x-position": 60,
+      "x-guide": {
+        "field": 60,
+        "column": "BH",
+        "title": "Official Record Book Number \u2013 Sale 1",
+        "length": "This entry has a variable length and can contain up to six alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 13414,
+        "duval_nonblank": 51022
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "OR_PAGE1",
+      "type": "string",
+      "description": "Official Record Page Number \u2013 Sale 1",
+      "x-observed-max-length": 4,
+      "x-position": 61,
+      "x-guide": {
+        "field": 61,
+        "column": "BI",
+        "title": "Official Record Page Number \u2013 Sale 1",
+        "length": "This entry has a variable length and can contain up to six alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 13414,
+        "duval_nonblank": 51022,
+        "leon_leading_zero": 1
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "CLERK_NO1",
+      "type": "string",
+      "description": "Clerk\u2019s Instrument Number \u2013 Sale 1",
+      "x-position": 62,
+      "x-guide": {
+        "field": 62,
+        "column": "BJ",
+        "title": "Clerk\u2019s Instrument Number \u2013 Sale 1",
+        "length": "This entry has a variable length and can contain up to 20 digits."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "SAL_CHNG_CD1",
+      "type": "string",
+      "description": "Sale Change Code \u2013 Sale 1",
+      "x-observed-max-length": 1,
+      "x-position": 63,
+      "x-guide": {
+        "field": 63,
+        "column": "BK",
+        "title": "Sale Change Code \u2013 Sale 1",
+        "length": "This entry has a fixed length and should appear as a one-digit number."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 160,
+        "duval_nonblank": 3946,
+        "leon_values": {
+          "7": 91,
+          "1": 36,
+          "3": 20,
+          "5": 7,
+          "8": 3,
+          "4": 3
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "MULTI_PAR_SAL2",
+      "type": "string",
+      "description": "Multi-Parcel \u2013 Sale 2; Multi-parcel sale flag (D = same book/page); unquoted",
+      "x-observed-max-length": 1,
+      "x-position": 64,
+      "x-guide": {
+        "field": 64,
+        "column": "BL",
+        "title": "Multi-Parcel \u2013 Sale 2",
+        "length": "This entry has a fixed length and should appear as a one-character alphanumeric entry."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 708,
+        "duval_nonblank": 3869,
+        "leon_values": {
+          "D": 708
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "QUAL_CD2",
+      "type": "string",
+      "description": "Qualification Code \u2013 Sale 2; Sale qualification code, 2 digits",
+      "x-observed-max-length": 2,
+      "x-position": 65,
+      "x-guide": {
+        "field": 65,
+        "column": "BM",
+        "title": "Qualification Code \u2013 Sale 2",
+        "length": "This entry has a fixed length and should appear as a two- digit number."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 2679,
+        "duval_nonblank": 10545,
+        "leon_leading_zero": 427,
+        "duval_leading_zero": 3685,
+        "leon_values": {
+          "11": 2047,
+          "01": 262,
+          "05": 127,
+          "30": 64,
+          "03": 37,
+          "18": 33,
+          "37": 30,
+          "12": 23,
+          "19": 19,
+          "98": 13,
+          "38": 7,
+          "16": 6,
+          "41": 3,
+          "17": 3,
+          "99": 2,
+          "40": 2,
+          "06": 1
+        }
+      },
+      "x-status": "measured",
+      "x-code-table": "../reference-docs/florida-dor-tax-roll-files/2026_NAL_SDF_NAP_Users_Guide.md#sale-qualification-codes-qual_cd1qual_cd2-nal-fields-5565-sdf-qual_cd-parsed"
+    },
+    {
+      "name": "VI_CD2",
+      "type": "string",
+      "description": "Vacant/Improved Code \u2013 Sale 2; Vacant/improved code, sale 2; quoted (VI_CD1 is not)",
+      "x-observed-max-length": 1,
+      "x-position": 66,
+      "x-guide": {
+        "field": 66,
+        "column": "BN",
+        "title": "Vacant/Improved Code \u2013 Sale 2",
+        "length": "This entry has a fixed length and should appear as a one-character alphanumeric entry."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 2679,
+        "duval_nonblank": 10545,
+        "leon_values": {
+          "I": 2073,
+          "V": 606
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "SALE_PRC2",
+      "type": "integer",
+      "description": "Sale Price \u2013 Sale 2",
+      "x-position": 67,
+      "x-guide": {
+        "field": 67,
+        "column": "BO",
+        "title": "Sale Price \u2013 Sale 2",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 2679,
+        "duval_nonblank": 10545
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "SALE_YR2",
+      "type": "integer",
+      "description": "Sale Year \u2013 Sale 2",
+      "x-position": 68,
+      "x-guide": {
+        "field": 68,
+        "column": "BP",
+        "title": "Sale Year \u2013 Sale 2",
+        "length": "This entry has a fixed length and should appear as a four-digit number."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 2679,
+        "duval_nonblank": 10545,
+        "leon_values": {
+          "2025": 1722,
+          "2026": 957
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "SALE_MO2",
+      "type": "string",
+      "description": "Sale Month \u2013 Sale 2; Sale month, 2 digits, quoted",
+      "x-observed-max-length": 2,
+      "x-position": 69,
+      "x-guide": {
+        "field": 69,
+        "column": "BQ",
+        "title": "Sale Month \u2013 Sale 2",
+        "length": "This entry has a fixed length and should appear as a two-digit number."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 2679,
+        "duval_nonblank": 10545,
+        "leon_leading_zero": 2288,
+        "duval_leading_zero": 9400,
+        "leon_values": {
+          "02": 433,
+          "03": 392,
+          "05": 305,
+          "04": 300,
+          "01": 293,
+          "06": 178,
+          "12": 166,
+          "10": 143,
+          "07": 137,
+          "09": 129,
+          "08": 121,
+          "11": 82
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "OR_BOOK2",
+      "type": "string",
+      "description": "Official Record Book Number \u2013 Sale 2",
+      "x-observed-max-length": 5,
+      "x-position": 70,
+      "x-guide": {
+        "field": 70,
+        "column": "BR",
+        "title": "Official Record Book Number \u2013 Sale 2",
+        "length": "This entry has a variable length and can contain up to six alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 2679,
+        "duval_nonblank": 10545
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "OR_PAGE2",
+      "type": "string",
+      "description": "Official Record Page Number \u2013 Sale 2",
+      "x-observed-max-length": 4,
+      "x-position": 71,
+      "x-guide": {
+        "field": 71,
+        "column": "BS",
+        "title": "Official Record Page Number \u2013 Sale 2",
+        "length": "This entry has a variable length and can contain up to six alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 2679,
+        "duval_nonblank": 10545
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "CLERK_NO2",
+      "type": "string",
+      "description": "Clerk\u2019s Instrument Number \u2013 Sale 2",
+      "x-position": 72,
+      "x-guide": {
+        "field": 72,
+        "column": "BT",
+        "title": "Clerk\u2019s Instrument Number \u2013 Sale 2",
+        "length": "This entry has a variable length and can contain up to 20 digits."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "SAL_CHNG_CD2",
+      "type": "string",
+      "description": "Sale Change Code \u2013 Sale 2",
+      "x-observed-max-length": 1,
+      "x-position": 73,
+      "x-guide": {
+        "field": 73,
+        "column": "BU",
+        "title": "Sale Change Code \u2013 Sale 2",
+        "length": "This entry has a fixed length and should appear as a one- digit number."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 37,
+        "duval_nonblank": 628,
+        "leon_values": {
+          "7": 29,
+          "3": 3,
+          "5": 2,
+          "1": 2,
+          "4": 1
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "OWN_NAME",
+      "type": "string",
+      "description": "Owner\u2019s Name; Primary owner name; capped at 30 characters in every year profiled although documented as up to 50",
+      "x-observed-max-length": 30,
+      "x-position": 74,
+      "x-guide": {
+        "field": 74,
+        "column": "BV",
+        "title": "Owner\u2019s Name",
+        "length": "This entry has a variable length and contains up to 50 alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "mismatch",
+      "x-mismatch": "documented as up to 50 characters; no value exceeds 30 in any profiled file"
+    },
+    {
+      "name": "OWN_ADDR1",
+      "type": "string",
+      "description": "Owner\u2019s Mailing Address \u2013 Line 1",
+      "x-observed-max-length": 40,
+      "x-position": 75,
+      "x-guide": {
+        "field": 75,
+        "column": "BW",
+        "title": "Owner\u2019s Mailing Address \u2013 Line 1",
+        "length": "This entry has a variable length and can contain up to 40 alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111257,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "OWN_ADDR2",
+      "type": "string",
+      "description": "Owner\u2019s Mailing Address \u2013 Line 2",
+      "x-observed-max-length": 40,
+      "x-position": 76,
+      "x-guide": {
+        "field": 76,
+        "column": "BX",
+        "title": "Owner\u2019s Mailing Address \u2013 Line 2",
+        "length": "This entry has a variable length and contains up to 40 alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 523,
+        "duval_nonblank": 24499
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "OWN_CITY",
+      "type": "string",
+      "description": "Owner's Mailing Address \u2013 City",
+      "x-observed-max-length": 40,
+      "x-position": 77,
+      "x-guide": {
+        "field": 77,
+        "column": "BY",
+        "title": "Owner's Mailing Address \u2013 City",
+        "length": "This entry has a variable length and can contain up to 40 alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111285,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "OWN_STATE",
+      "type": "string",
+      "description": "Owner's Mailing Address \u2013 State; 2-letter state, or a country name for foreign owners (e.g. CANADA)",
+      "x-observed-max-length": 20,
+      "x-position": 78,
+      "x-guide": {
+        "field": 78,
+        "column": "BZ",
+        "title": "Owner's Mailing Address \u2013 State",
+        "length": "This entry has a variable length and can contain up to 25 alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111289,
+        "duval_nonblank": 403201
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "OWN_ZIPCD",
+      "type": "string",
+      "description": "Owner's Mailing Address \u2013 U.S; Owner mailing ZIP; UNQUOTED in the CSV, so type-inferring readers drop leading zeros (326 Leon and 2,729 Duval values start with 0); read as text",
+      "x-observed-max-length": 5,
+      "x-position": 79,
+      "x-guide": {
+        "field": 79,
+        "column": "CA",
+        "title": "Owner's Mailing Address \u2013 U.S",
+        "length": "This entry has a fixed length and should appear as a five-digit number."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 111267,
+        "duval_nonblank": 403187,
+        "leon_leading_zero": 326,
+        "duval_leading_zero": 2729
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "OWN_STATE_DOM",
+      "type": "string",
+      "description": "Owner\u2019s State of Domicile; Documented owner state of domicile; always blank in the 2026P files",
+      "x-position": 80,
+      "x-guide": {
+        "field": 80,
+        "column": "CB",
+        "title": "Owner\u2019s State of Domicile",
+        "length": "This entry has a fixed length and should appear as a two-character alphanumeric entry."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "FIDU_NAME",
+      "type": "string",
+      "description": "Fiduciary's Name",
+      "x-position": 81,
+      "x-guide": {
+        "field": 81,
+        "column": "CC",
+        "title": "Fiduciary's Name"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "FIDU_ADDR1",
+      "type": "string",
+      "description": "Fiduciary's Mailing Address \u2013 Line 1",
+      "x-position": 82,
+      "x-guide": {
+        "field": 82,
+        "column": "CD",
+        "title": "Fiduciary's Mailing Address \u2013 Line 1"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "FIDU_ADDR2",
+      "type": "string",
+      "description": "Fiduciary's Mailing Address \u2013 Line 2",
+      "x-position": 83,
+      "x-guide": {
+        "field": 83,
+        "column": "CE",
+        "title": "Fiduciary's Mailing Address \u2013 Line 2"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "FIDU_CITY",
+      "type": "string",
+      "description": "Fiduciary's Mailing Address \u2013 City",
+      "x-position": 84,
+      "x-guide": {
+        "field": 84,
+        "column": "CF",
+        "title": "Fiduciary's Mailing Address \u2013 City"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "FIDU_STATE",
+      "type": "string",
+      "description": "Fiduciary's Mailing Address \u2013 State",
+      "x-position": 85,
+      "x-guide": {
+        "field": 85,
+        "column": "CG",
+        "title": "Fiduciary's Mailing Address \u2013 State"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "FIDU_ZIPCD",
+      "type": "string",
+      "description": "Fiduciary's Mailing Address \u2013 U.S",
+      "x-position": 86,
+      "x-guide": {
+        "field": 86,
+        "column": "CH",
+        "title": "Fiduciary's Mailing Address \u2013 U.S"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "FIDU_CD",
+      "type": "string",
+      "description": "Fiduciary Code",
+      "x-position": 87,
+      "x-guide": {
+        "field": 87,
+        "column": "CI",
+        "title": "Fiduciary Code"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "S_LEGAL",
+      "type": "string",
+      "description": "Short Legal Description",
+      "x-observed-max-length": 30,
+      "x-position": 88,
+      "x-guide": {
+        "field": 88,
+        "column": "CJ",
+        "title": "Short Legal Description",
+        "length": "This entry has a variable length and can contain up to 30 alphanumeric characters, including embedded punctuation."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111378,
+        "duval_nonblank": 404023,
+        "duval_leading_zero": 2
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "APP_STAT",
+      "type": "string",
+      "description": "Homestead Applicant\u2019s Status",
+      "x-observed-max-length": 1,
+      "x-position": 89,
+      "x-guide": {
+        "field": 89,
+        "column": "CK",
+        "title": "Homestead Applicant\u2019s Status",
+        "length": "This entry has a fixed length and should appear as a one-character alphanumeric entry."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 48284,
+        "duval_nonblank": 212984,
+        "leon_values": {
+          "M": 25964,
+          "S": 9510,
+          "O": 5873,
+          "D": 4229,
+          "W": 2708
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "CO_APP_STAT",
+      "type": "string",
+      "description": "Homestead Co-Applicant\u2019s Status",
+      "x-observed-max-length": 1,
+      "x-position": 90,
+      "x-guide": {
+        "field": 90,
+        "column": "CL",
+        "title": "Homestead Co-Applicant\u2019s Status",
+        "length": "This entry has a fixed length and should appear as a one-character alphanumeric entry."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 25438,
+        "duval_nonblank": 98589,
+        "leon_values": {
+          "M": 23924,
+          "S": 826,
+          "O": 317,
+          "W": 196,
+          "D": 174,
+          "H": 1
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "MKT_AR",
+      "type": "string",
+      "description": "Market Area Code",
+      "x-observed-max-length": 2,
+      "x-position": 91,
+      "x-guide": {
+        "field": 91,
+        "column": "CM",
+        "title": "Market Area Code",
+        "length": "This entry has a variable length and can contain up to three alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023,
+        "leon_leading_zero": 35,
+        "leon_values": {
+          "9": 29153,
+          "3": 25339,
+          "1": 14943,
+          "5": 11571,
+          "8": 10842,
+          "4": 4910,
+          "10": 4804,
+          "7": 3928,
+          "6": 3106,
+          "2": 2748,
+          "03": 35
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "NBRHD_CD",
+      "type": "string",
+      "description": "Neighborhood Code",
+      "x-observed-max-length": 8,
+      "x-position": 92,
+      "x-guide": {
+        "field": 92,
+        "column": "CN",
+        "title": "Neighborhood Code",
+        "length": "This entry has a variable length and can contain up to 10 digits."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "PUBLIC_LND",
+      "type": "string",
+      "description": "Public Land",
+      "x-observed-max-length": 1,
+      "x-position": 93,
+      "x-guide": {
+        "field": 93,
+        "column": "CO",
+        "title": "Public Land",
+        "length": "This entry has a fixed length and should appear as a one-character alphanumeric entry."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 2413,
+        "duval_nonblank": 7039,
+        "leon_values": {
+          "M": 993,
+          "C": 539,
+          "T": 337,
+          "S": 280,
+          "P": 162,
+          "F": 102
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "TAX_AUTH_CD",
+      "type": "string",
+      "description": "Taxing Authority Code",
+      "x-observed-max-length": 5,
+      "x-position": 94,
+      "x-guide": {
+        "field": 94,
+        "column": "CP",
+        "title": "Taxing Authority Code",
+        "length": "This entry has a variable length and can contain up to five alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023,
+        "leon_values": {
+          "1": 63114,
+          "2": 47561,
+          "3": 704
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "TWN",
+      "type": "string",
+      "description": "Township Number",
+      "x-observed-max-length": 3,
+      "x-position": 95,
+      "x-guide": {
+        "field": 95,
+        "column": "CQ",
+        "title": "Township Number",
+        "length": "This entry has a fixed length and should appear as a three-character entry."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023,
+        "leon_values": {
+          "01N": 60342,
+          "01S": 27175,
+          "02N": 18522,
+          "02S": 4162,
+          "03N": 1178
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "RNG",
+      "type": "string",
+      "description": "Range Number",
+      "x-observed-max-length": 3,
+      "x-position": 96,
+      "x-guide": {
+        "field": 96,
+        "column": "CR",
+        "title": "Range Number",
+        "length": "This entry has a fixed length and should appear as a three-character entry."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023,
+        "leon_values": {
+          "01E": 53598,
+          "01W": 41761,
+          "02E": 9577,
+          "02W": 2697,
+          "03E": 1707,
+          "04W": 1001,
+          "03W": 969,
+          "05W": 69
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "SEC",
+      "type": "string",
+      "description": "Section or Grant Number; Section; unquoted, 1-2 digits (documented as a 3-character entry)",
+      "x-observed-max-length": 2,
+      "x-position": 97,
+      "x-guide": {
+        "field": 97,
+        "column": "CS",
+        "title": "Section or Grant Number",
+        "length": "This entry has a fixed length and should appear as a three-character entry."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "mismatch",
+      "x-mismatch": "documented as a 3-character entry; files hold 1-2 unquoted digits"
+    },
+    {
+      "name": "CENSUS_BK",
+      "type": "string",
+      "description": "Census Block Group Number; Block group GEOID, 12 digits in the files (documented as 16); [:11] is the ACS tract GEOID",
+      "x-observed-max-length": 12,
+      "x-position": 98,
+      "x-guide": {
+        "field": 98,
+        "column": "CT",
+        "title": "Census Block Group Number",
+        "length": "This entry has a fixed length and should appear as a 16- digit entry."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "mismatch",
+      "x-mismatch": "documented as 16 digits; 12-digit block-group GEOIDs in the files"
+    },
+    {
+      "name": "PHY_ADDR1",
+      "type": "string",
+      "description": "Physical Address \u2013 Line 1",
+      "x-observed-max-length": 40,
+      "x-position": 99,
+      "x-guide": {
+        "field": 99,
+        "column": "CU",
+        "title": "Physical Address \u2013 Line 1",
+        "length": "This entry has a variable length and can contain up to 40 alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "PHY_ADDR2",
+      "type": "string",
+      "description": "Physical Address \u2013 Line 2",
+      "x-position": 100,
+      "x-guide": {
+        "field": 100,
+        "column": "CV",
+        "title": "Physical Address \u2013 Line 2",
+        "length": "This entry has a variable length and can contain up to 40 alphanumeric characters."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "PHY_CITY",
+      "type": "string",
+      "description": "Physical Location \u2013 City",
+      "x-observed-max-length": 18,
+      "x-position": 101,
+      "x-guide": {
+        "field": 101,
+        "column": "CW",
+        "title": "Physical Location \u2013 City",
+        "length": "This entry has a variable length and can contain up to 40 alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "PHY_ZIPCD",
+      "type": "string",
+      "description": "Physical Location \u2013 U.S; Situs ZIP; unquoted in the CSV; read as text",
+      "x-observed-max-length": 5,
+      "x-position": 102,
+      "x-guide": {
+        "field": 102,
+        "column": "CX",
+        "title": "Physical Location \u2013 U.S",
+        "length": "This entry has a fixed length and should appear as a five-digit entry."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023,
+        "leon_values": {
+          "32303": 19595,
+          "32312": 14789,
+          "32309": 13717,
+          "32301": 10606,
+          "32305": 9885,
+          "32308": 9820,
+          "32304": 9449,
+          "32311": 9104,
+          "32310": 7228,
+          "32317": 7145,
+          "32307": 22,
+          "32306": 19
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "ALT_KEY",
+      "type": "string",
+      "description": "Alternate Key Number",
+      "x-observed-max-length": 19,
+      "x-position": 103,
+      "x-guide": {
+        "field": 103,
+        "column": "CY",
+        "title": "Alternate Key Number",
+        "length": "This entry has a variable length and can contain up to 26 alphanumeric characters."
+      },
+      "x-csv-quoted": "leon only",
+      "x-observed": {
+        "leon_nonblank": 47976,
+        "duval_nonblank": 0,
+        "leon_leading_zero": 5
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "ASS_TRNSFR_FG",
+      "type": "string",
+      "description": "Assessment Differential Transfer Flag",
+      "x-observed-max-length": 1,
+      "x-position": 104,
+      "x-guide": {
+        "field": 104,
+        "column": "CZ",
+        "title": "Assessment Differential Transfer Flag",
+        "length": "This entry has a fixed length and should appear as the digit \u201c1."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 750,
+        "duval_nonblank": 2291,
+        "leon_values": {
+          "1": 750
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "PREV_HMSTD_OWN",
+      "type": "string",
+      "description": "Number of Owners \u2013 Previous Homestead",
+      "x-observed-max-length": 1,
+      "x-position": 105,
+      "x-guide": {
+        "field": 105,
+        "column": "DA",
+        "title": "Number of Owners \u2013 Previous Homestead",
+        "length": "This entry has a variable length and can contain up to two digits."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 750,
+        "duval_nonblank": 2291,
+        "leon_values": {
+          "1": 735,
+          "2": 14,
+          "3": 1
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "ASS_DIF_TRNS",
+      "type": "integer",
+      "description": "Assessment Differential Transferred",
+      "x-position": 106,
+      "x-guide": {
+        "field": 106,
+        "column": "DB",
+        "title": "Assessment Differential Transferred",
+        "length": "This entry has a variable length and can contain up to 12 digits."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 750,
+        "duval_nonblank": 2291
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "CONO_PRV_HM",
+      "type": "string",
+      "description": "County Number Previous Homestead",
+      "x-observed-max-length": 2,
+      "x-position": 107,
+      "x-guide": {
+        "field": 107,
+        "column": "DC",
+        "title": "County Number Previous Homestead",
+        "length": "This entry has a fixed length and should appear as a two-digit entry."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 750,
+        "duval_nonblank": 2291
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "PARCEL_ID_PRV_HMSTD",
+      "type": "string",
+      "description": "Parcel ID \u2013 Previous Homestead",
+      "x-observed-max-length": 26,
+      "x-position": 108,
+      "x-guide": {
+        "field": 108,
+        "column": "DD",
+        "title": "Parcel ID \u2013 Previous Homestead",
+        "length": "This entry has a variable length and can contain up to 26 alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 750,
+        "duval_nonblank": 2291,
+        "leon_leading_zero": 14,
+        "duval_leading_zero": 216
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "YR_VAL_TRNSF",
+      "type": "integer",
+      "description": "Year Value Transferred",
+      "x-position": 109,
+      "x-guide": {
+        "field": 109,
+        "column": "DE",
+        "title": "Year Value Transferred",
+        "length": "This entry has a fixed length and should appear as a four-digit entry."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 750,
+        "duval_nonblank": 2291,
+        "leon_values": {
+          "2025": 620,
+          "2024": 88,
+          "2023": 42
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_01",
+      "type": "integer",
+      "description": "Up to $25,000 Value of homestead exemption. First $25,000 homestead exemption applicable to all tax levies, subject to statute.; Homestead exemption value (first $25,000); > 0 means homestead",
+      "x-position": 110,
+      "x-guide": {
+        "field": 110,
+        "title": "Up to $25,000 Value of homestead exemption. First $25,000 homestead exemption applicable to all tax levies, subject to statute.",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.031(1)(a)"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 58098,
+        "duval_nonblank": 212984
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_02",
+      "type": "integer",
+      "description": "Up to $26,411 Value of additional homestead exemption up to $26,411. Additional homestead exemption applicable for all levies other than school district levies. Applied to assessed values between $50,000 and $75,000.",
+      "x-position": 111,
+      "x-guide": {
+        "field": 111,
+        "title": "Up to $26,411 Value of additional homestead exemption up to $26,411. Additional homestead exemption applicable for all levies other than school district levies. Applied to assessed values between $50,000 and $75,000.",
+        "applies_school_county_municipality": "No Yes Yes",
+        "statute": "196.031(1)(b)"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 55184,
+        "duval_nonblank": 212984
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_03",
+      "type": "integer",
+      "description": "County determined Up to $50,000 Value of county determined additional exemption for low-income seniors 65 and older whose household income does not exceed $20,000, adjusted annually based on the CPI starting January 1, 2001. Amount of additional exemption determined by county ordinance.",
+      "x-position": 112,
+      "x-guide": {
+        "field": 112,
+        "title": "County determined Up to $50,000 Value of county determined additional exemption for low-income seniors 65 and older whose household income does not exceed $20,000, adjusted annually based on the CPI starting January 1, 2001. Amount of additional exemption determined by county ordinance.",
+        "applies_school_county_municipality": "No Yes No",
+        "statute": "196.075*"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 1573,
+        "duval_nonblank": 7612
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_04",
+      "type": "integer",
+      "description": "Municipality determined Up to $50,000 Value of municipality determined additional exemption for low-income seniors 65 and older. Amount of additional exemption determined by municipal ordinance.",
+      "x-position": 113,
+      "x-guide": {
+        "field": 113,
+        "title": "Municipality determined Up to $50,000 Value of municipality determined additional exemption for low-income seniors 65 and older. Amount of additional exemption determined by municipal ordinance.",
+        "applies_school_county_municipality": "No No Yes",
+        "statute": "196.075*"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 791,
+        "duval_nonblank": 0
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_05",
+      "type": "integer",
+      "description": "Totally exempt Value of exemptions for certain permanently and totally disabled veterans and their surviving spouses subject to statute",
+      "x-position": 114,
+      "x-guide": {
+        "field": 114,
+        "title": "Totally exempt Value of exemptions for certain permanently and totally disabled veterans and their surviving spouses subject to statute",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.081"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 1233,
+        "duval_nonblank": 9874
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_06",
+      "type": "integer",
+      "description": "Totally exempt Value of exemption for disabled veterans confined to wheelchairs and surviving spouses, subject to statute",
+      "x-position": 115,
+      "x-guide": {
+        "field": 115,
+        "title": "Totally exempt Value of exemption for disabled veterans confined to wheelchairs and surviving spouses, subject to statute",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.091"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 3,
+        "duval_nonblank": 2,
+        "leon_values": {
+          "326452": 1,
+          "141804": 1,
+          "204481": 1
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_07",
+      "type": "integer",
+      "description": "Totally exempt Value of exemption for a licensed child care facility operating in an enterprise zone, subject to statute",
+      "x-position": 116,
+      "x-guide": {
+        "field": 116,
+        "title": "Totally exempt Value of exemption for a licensed child care facility operating in an enterprise zone, subject to statute",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.095"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 2
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_08",
+      "type": "integer",
+      "description": "Totally exempt Value of exemption for totally and permanently disabled persons, subject to statute",
+      "x-position": 117,
+      "x-guide": {
+        "field": 117,
+        "title": "Totally exempt Value of exemption for totally and permanently disabled persons, subject to statute",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.101"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 55,
+        "duval_nonblank": 248
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_09",
+      "type": "integer",
+      "description": "Totally exempt Value of constitutional charitable, religious, scientific or literary exemption. Section 196.196, F.S., contains criteria for determining applicability.",
+      "x-position": 118,
+      "x-guide": {
+        "field": 118,
+        "title": "Totally exempt Value of constitutional charitable, religious, scientific or literary exemption. Section 196.196, F.S., contains criteria for determining applicability.",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.196"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 898,
+        "duval_nonblank": 2696
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_10",
+      "type": "integer",
+      "description": "Up to 50% Value of county adopted exemption for historic property used for certain commercial or nonprofit purposes, subject to statute",
+      "x-position": 119,
+      "x-guide": {
+        "field": 119,
+        "title": "Up to 50% Value of county adopted exemption for historic property used for certain commercial or nonprofit purposes, subject to statute",
+        "applies_school_county_municipality": "No Yes No",
+        "statute": "196.1961*"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 32,
+        "duval_nonblank": 0
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_11",
+      "type": "integer",
+      "description": "Up to 50% Value of municipality determined exemption for historic property used for certain commercial or nonprofit purposes, subject to statute",
+      "x-position": 120,
+      "x-guide": {
+        "field": 120,
+        "title": "Up to 50% Value of municipality determined exemption for historic property used for certain commercial or nonprofit purposes, subject to statute",
+        "applies_school_county_municipality": "No No Yes",
+        "statute": "196.1961*"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 31,
+        "duval_nonblank": 0
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_12",
+      "type": "integer",
+      "description": "Up to totally exempt Value of exemption for certain property used by hospitals, nursing homes, and homes for special services, subject to statute",
+      "x-position": 121,
+      "x-guide": {
+        "field": 121,
+        "title": "Up to totally exempt Value of exemption for certain property used by hospitals, nursing homes, and homes for special services, subject to statute",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.197"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 49,
+        "duval_nonblank": 157
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_13",
+      "type": "integer",
+      "description": "Up to totally exempt Value of exemption for certain property used by nonprofit homes for the aged, subject to statute",
+      "x-position": 122,
+      "x-guide": {
+        "field": 122,
+        "title": "Up to totally exempt Value of exemption for certain property used by nonprofit homes for the aged, subject to statute",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.1975"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 2,
+        "duval_nonblank": 23
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_14",
+      "type": "integer",
+      "description": "Up to $25,000 per apartment Value of exemption for property used by proprietary continuing care facilities, subject to statute",
+      "x-position": 123,
+      "x-guide": {
+        "field": 123,
+        "title": "Up to $25,000 per apartment Value of exemption for property used by proprietary continuing care facilities, subject to statute",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.1977"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 1
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_15",
+      "type": "integer",
+      "description": "Determined by statute Affordable housing property exemption, subject to statute",
+      "x-position": 124,
+      "x-guide": {
+        "field": 124,
+        "title": "Determined by statute Affordable housing property exemption, subject to statute",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.1978 & 196.196"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 146,
+        "duval_nonblank": 384
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_16",
+      "type": "integer",
+      "description": "Totally exempt Value of educational property exemption, subject to statute",
+      "x-position": 125,
+      "x-guide": {
+        "field": 125,
+        "title": "Totally exempt Value of educational property exemption, subject to statute",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.198"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 74,
+        "duval_nonblank": 334
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_17",
+      "type": "integer",
+      "description": "Totally exempt Value of charter school property tax exemption, subject to statute",
+      "x-position": 126,
+      "x-guide": {
+        "field": 126,
+        "title": "Totally exempt Value of charter school property tax exemption, subject to statute",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.1983"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 8,
+        "duval_nonblank": 61
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_18",
+      "type": "integer",
+      "description": "Up to totally exempt Value of labor organization property tax exemption, subject to statute",
+      "x-position": 127,
+      "x-guide": {
+        "field": 127,
+        "title": "Up to totally exempt Value of labor organization property tax exemption, subject to statute",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.1985"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 23
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_19",
+      "type": "integer",
+      "description": "Totally exempt Value of community center property tax exemption, subject to statute",
+      "x-position": 128,
+      "x-guide": {
+        "field": 128,
+        "title": "Totally exempt Value of community center property tax exemption, subject to statute",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.1986"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 20
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_20",
+      "type": "integer",
+      "description": "Totally exempt Value of government property tax exemption, subject to statute",
+      "x-position": 129,
+      "x-guide": {
+        "field": 129,
+        "title": "Totally exempt Value of government property tax exemption, subject to statute",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.199"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 2405,
+        "duval_nonblank": 7124
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_21",
+      "type": "integer",
+      "description": "Totally exempt Value of exemption for property under certain agreements with local governments for use of public property, subject to statute",
+      "x-position": 130,
+      "x-guide": {
+        "field": 130,
+        "title": "Totally exempt Value of exemption for property under certain agreements with local governments for use of public property, subject to statute",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.1993"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "EXMPT_22",
+      "type": "integer",
+      "description": "Up to 100% Value of county economic development ad valorem tax exemptions, subject to statute",
+      "x-position": 131,
+      "x-guide": {
+        "field": 131,
+        "title": "Up to 100% Value of county economic development ad valorem tax exemptions, subject to statute",
+        "applies_school_county_municipality": "No Yes No",
+        "statute": "196.1995*"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "EXMPT_23",
+      "type": "integer",
+      "description": "Up to 100% Value of municipality economic development ad valorem tax exemptions, subject to statute",
+      "x-position": 132,
+      "x-guide": {
+        "field": 132,
+        "title": "Up to 100% Value of municipality economic development ad valorem tax exemptions, subject to statute",
+        "applies_school_county_municipality": "No No Yes",
+        "statute": "196.1995*"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "EXMPT_24",
+      "type": "integer",
+      "description": "Up to 100% Value of county ad valorem exemptions for historic property improvements, subject to statute",
+      "x-position": 133,
+      "x-guide": {
+        "field": 133,
+        "title": "Up to 100% Value of county ad valorem exemptions for historic property improvements, subject to statute",
+        "applies_school_county_municipality": "No Yes No",
+        "statute": "196.1997*"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 12
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_25",
+      "type": "integer",
+      "description": "Up to 100% Value of municipality ad valorem exemptions for historic property improvements, subject to statute",
+      "x-position": 134,
+      "x-guide": {
+        "field": 134,
+        "title": "Up to 100% Value of municipality ad valorem exemptions for historic property improvements, subject to statute",
+        "applies_school_county_municipality": "No No Yes",
+        "statute": "196.1997*"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "EXMPT_26",
+      "type": "integer",
+      "description": "Up to 100% Value of county additional ad valorem tax exemptions for historic properties open to the public, subject to statute",
+      "x-position": 135,
+      "x-guide": {
+        "field": 135,
+        "title": "Up to 100% Value of county additional ad valorem tax exemptions for historic properties open to the public, subject to statute",
+        "applies_school_county_municipality": "No Yes No",
+        "statute": "196.1998*"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "EXMPT_27",
+      "type": "integer",
+      "description": "Up to 100% Value of municipality additional ad valorem tax exemptions for historic properties open to the public, subject to statute",
+      "x-position": 136,
+      "x-guide": {
+        "field": 136,
+        "title": "Up to 100% Value of municipality additional ad valorem tax exemptions for historic properties open to the public, subject to statute",
+        "applies_school_county_municipality": "No No Yes",
+        "statute": "196.1998*"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "EXMPT_28",
+      "type": "integer",
+      "description": "No longer in use",
+      "x-position": 137,
+      "x-guide": {
+        "field": 137,
+        "title": "No longer in use"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "EXMPT_29",
+      "type": "integer",
+      "description": "Totally exempt Value of not-for-profit sewer and water company property tax exemption, subject to statute",
+      "x-position": 138,
+      "x-guide": {
+        "field": 138,
+        "title": "Totally exempt Value of not-for-profit sewer and water company property tax exemption, subject to statute",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.2001"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "EXMPT_30",
+      "type": "integer",
+      "description": "Totally exempt Value of property tax exemption for s. 501(c)(12) not-for-profit water and wastewater systems, subject to statute",
+      "x-position": 139,
+      "x-guide": {
+        "field": 139,
+        "title": "Totally exempt Value of property tax exemption for s. 501(c)(12) not-for-profit water and wastewater systems, subject to statute",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.2002"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 42,
+        "duval_nonblank": 0
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_31",
+      "type": "integer",
+      "description": "$500 Value of property tax exemption for blind persons",
+      "x-position": 140,
+      "x-guide": {
+        "field": 140,
+        "title": "$500 Value of property tax exemption for blind persons",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.202"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 39,
+        "duval_nonblank": 161,
+        "leon_values": {
+          "5000": 34,
+          "0": 3,
+          "992": 1,
+          "4723": 1
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_32",
+      "type": "integer",
+      "description": "$500 Value of property tax exemption for widowers",
+      "x-position": 141,
+      "x-guide": {
+        "field": 141,
+        "title": "$500 Value of property tax exemption for widowers",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.202"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 863,
+        "duval_nonblank": 2460,
+        "leon_values": {
+          "5000": 820,
+          "0": 39,
+          "1472": 1,
+          "4614": 1,
+          "2023": 1,
+          "1874": 1
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_33",
+      "type": "integer",
+      "description": "$500 Value of property tax exemption for widows",
+      "x-position": 142,
+      "x-guide": {
+        "field": 142,
+        "title": "$500 Value of property tax exemption for widows",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.202"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 3896,
+        "duval_nonblank": 12720
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_34",
+      "type": "integer",
+      "description": "$500 Value of property tax exemption of persons totally and permanently disabled",
+      "x-position": 143,
+      "x-guide": {
+        "field": 143,
+        "title": "$500 Value of property tax exemption of persons totally and permanently disabled",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.202"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 647,
+        "duval_nonblank": 3696,
+        "leon_values": {
+          "5000": 604,
+          "0": 32,
+          "10000": 6,
+          "3026": 1,
+          "4894": 1,
+          "3408": 1,
+          "1486": 1,
+          "514": 1
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_35",
+      "type": "integer",
+      "description": "$5,000 Value of property tax exemption for disabled ex- service members; evidence of disability",
+      "x-position": 144,
+      "x-guide": {
+        "field": 144,
+        "title": "$5,000 Value of property tax exemption for disabled ex- service members; evidence of disability",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.24"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 1470,
+        "duval_nonblank": 11498,
+        "leon_values": {
+          "5000": 1144,
+          "0": 314,
+          "10000": 9,
+          "2674": 1,
+          "2205": 1,
+          "166": 1
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_36",
+      "type": "integer",
+      "description": "Totally exempt Land dedicated in perpetuity for conservation purposes and used exclusively for those purposes",
+      "x-position": 145,
+      "x-guide": {
+        "field": 145,
+        "title": "Totally exempt Land dedicated in perpetuity for conservation purposes and used exclusively for those purposes",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.26(2)"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 102,
+        "duval_nonblank": 12
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_37",
+      "type": "integer",
+      "description": "50% exemption Land dedicated in perpetuity for conservation purposes but also used for commercial purposes",
+      "x-position": 146,
+      "x-guide": {
+        "field": 146,
+        "title": "50% exemption Land dedicated in perpetuity for conservation purposes but also used for commercial purposes",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.26(3)"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 2,
+        "duval_nonblank": 3,
+        "leon_values": {
+          "55370": 1,
+          "117735": 1
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_38",
+      "type": "integer",
+      "description": "Up to 100% exemption Value of property tax exemption for homestead property owned by persons who are deployed military personnel outside the U.S.",
+      "x-position": 147,
+      "x-guide": {
+        "field": 147,
+        "title": "Up to 100% exemption Value of property tax exemption for homestead property owned by persons who are deployed military personnel outside the U.S.",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.173"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 1,
+        "duval_nonblank": 219,
+        "leon_values": {
+          "10140": 1
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_39",
+      "type": "integer",
+      "description": "Totally exempt County adopted additional exemption for low- income seniors 65 and older who have maintained permanent residence for at least 25 years in a property with a just value less than $250,000 at the time of the original application and whose household income does not exceed $20,000, adjusted annually based on the CPI starting January 1, 2001",
+      "x-position": 148,
+      "x-guide": {
+        "field": 148,
+        "title": "Totally exempt County adopted additional exemption for low- income seniors 65 and older who have maintained permanent residence for at least 25 years in a property with a just value less than $250,000 at the time of the original application and whose household income does not exceed $20,000, adjusted annually based on the CPI starting January 1, 2001",
+        "applies_school_county_municipality": "No Yes No",
+        "statute": "196.075*"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 725,
+        "duval_nonblank": 1901
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_40",
+      "type": "integer",
+      "description": "Totally exempt Municipality adopted additional exemption for low- income seniors 65 and older who have maintained permanent residence for at least 25 years in a property with a just value less than $250,000 at the time of the original application and whose household income does not exceed $20,000, adjusted annually based on the CPI starting January 1, 2001",
+      "x-position": 149,
+      "x-guide": {
+        "field": 149,
+        "title": "Totally exempt Municipality adopted additional exemption for low- income seniors 65 and older who have maintained permanent residence for at least 25 years in a property with a just value less than $250,000 at the time of the original application and whose household income does not exceed $20,000, adjusted annually based on the CPI starting January 1, 2001",
+        "applies_school_county_municipality": "No No Yes",
+        "statute": "196.075*"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 349,
+        "duval_nonblank": 0
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_41",
+      "type": "integer",
+      "description": "Totally exempt Exemption for first responder totally and permanently disabled in the line of duty or surviving spouse; surviving spouse of first responder who died in the line of duty (new in 2018)",
+      "x-position": 150,
+      "x-guide": {
+        "field": 150,
+        "title": "Totally exempt Exemption for first responder totally and permanently disabled in the line of duty or surviving spouse; surviving spouse of first responder who died in the line of duty (new in 2018)",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.081(6) 196.102"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 11,
+        "duval_nonblank": 29,
+        "leon_values": {
+          "226310": 1,
+          "220240": 1,
+          "330459": 1,
+          "269499": 1,
+          "142419": 1,
+          "332793": 1,
+          "117178": 1,
+          "131478": 1,
+          "118317": 1,
+          "476550": 1,
+          "88757": 1
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_42",
+      "type": "integer",
+      "description": "Totally exempt Biblical History Display Property",
+      "x-position": 151,
+      "x-guide": {
+        "field": 151,
+        "title": "Totally exempt Biblical History Display Property",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.1987"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "EXMPT_43",
+      "type": "integer",
+      "description": "Up to 100% FHFC \u2013 certified new multi-family Multifamily project subject to Land Use Restriction Agreement with the Florida Housing Finance Corporation or Housing Finance Authority",
+      "x-position": 152,
+      "x-guide": {
+        "field": 152,
+        "title": "Up to 100% FHFC \u2013 certified new multi-family Multifamily project subject to Land Use Restriction Agreement with the Florida Housing Finance Corporation or Housing Finance Authority",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "Yes Yes Yes 196.1978 (3) 196.1978 (4)"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 1,
+        "duval_nonblank": 39
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_44",
+      "type": "integer",
+      "description": "Totally Exempt Land Leased by a Non-Profit for Affordable Housing",
+      "x-position": 153,
+      "x-guide": {
+        "field": 153,
+        "title": "Totally Exempt Land Leased by a Non-Profit for Affordable Housing",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.1978 (1)(b)"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 49
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_45",
+      "type": "integer",
+      "description": "Up to 100% County Affordable Housing Program",
+      "x-position": 154,
+      "x-guide": {
+        "field": 154,
+        "title": "Up to 100% County Affordable Housing Program",
+        "applies_school_county_municipality": "No Yes No",
+        "statute": "196.1979"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 24
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_46",
+      "type": "integer",
+      "description": "Up to 100% Municipal Affordable Housing Program",
+      "x-position": 155,
+      "x-guide": {
+        "field": 155,
+        "title": "Up to 100% Municipal Affordable Housing Program",
+        "applies_school_county_municipality": "No No Yes",
+        "statute": "196.1979"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "EXMPT_47",
+      "type": "integer",
+      "description": "Affordable housing property owned by this state; exemption amount per official code table",
+      "x-status": "measured",
+      "x-position": 156
+    },
+    {
+      "name": "EXMPT_48",
+      "type": "integer",
+      "description": "Affordable housing property on governmental property; exemption amount per official code table",
+      "x-status": "measured",
+      "x-position": 157
+    },
+    {
+      "name": "EXMPT_80",
+      "type": "integer",
+      "description": "Varied % discount Disabled Veterans Homestead Discount for veterans 65 and older, subject to statute",
+      "x-position": 158,
+      "x-guide": {
+        "field": 158,
+        "title": "Varied % discount Disabled Veterans Homestead Discount for veterans 65 and older, subject to statute",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "196.082"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 301,
+        "duval_nonblank": 905
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_81",
+      "type": "integer",
+      "description": "Reduction Reduction in assessment for living quarters of parents or grandparents",
+      "x-position": 159,
+      "x-guide": {
+        "field": 159,
+        "title": "Reduction Reduction in assessment for living quarters of parents or grandparents",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "193.703"
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 26,
+        "duval_nonblank": 21
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "EXMPT_82",
+      "type": "integer",
+      "description": "Totally Exempt Land available for taxes",
+      "x-position": 160,
+      "x-guide": {
+        "field": 160,
+        "title": "Totally Exempt Land available for taxes",
+        "applies_school_county_municipality": "Yes Yes Yes",
+        "statute": "197.502"
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "SEQ_NO",
+      "type": "integer",
+      "description": "File Sequence Number",
+      "x-position": 161,
+      "x-guide": {
+        "field": 161,
+        "column": "EY",
+        "title": "File Sequence Number",
+        "length": "This entry has a variable length and can contain up to seven digits."
+      },
+      "x-csv-quoted": "no",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "RS_ID",
+      "type": "string",
+      "description": "Real Property Submission Identification Code",
+      "x-observed-max-length": 4,
+      "x-position": 162,
+      "x-guide": {
+        "field": 162,
+        "column": "EZ",
+        "title": "Real Property Submission Identification Code",
+        "length": "This entry has a variable length and can contain up to four alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023,
+        "leon_values": {
+          "2DEA": 111379
+        }
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "MP_ID",
+      "type": "string",
+      "description": "Master Parcel Identification Code",
+      "x-observed-max-length": 8,
+      "x-position": 163,
+      "x-guide": {
+        "field": 163,
+        "column": "FA",
+        "title": "Master Parcel Identification Code",
+        "length": "This entry has a variable length and can contain up to eight alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023,
+        "leon_leading_zero": 1207,
+        "duval_leading_zero": 15364
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "STATE_PAR_ID",
+      "type": "string",
+      "description": "Uniform Parcel Identification Code",
+      "x-observed-max-length": 18,
+      "x-position": 164,
+      "x-guide": {
+        "field": 164,
+        "column": "FB",
+        "title": "Uniform Parcel Identification Code",
+        "length": "This entry has a variable length and can contain up to 18 alphanumeric characters."
+      },
+      "x-csv-quoted": "yes",
+      "x-observed": {
+        "leon_nonblank": 111379,
+        "duval_nonblank": 404023
+      },
+      "x-status": "measured"
+    },
+    {
+      "name": "SPC_CIR_CD",
+      "type": "string",
+      "description": "Special Circumstances Code",
+      "x-position": 165,
+      "x-guide": {
+        "field": 165,
+        "column": "FC",
+        "title": "Special Circumstances Code",
+        "length": "This entry has a fixed length and should appear as a one- digit entry."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "SPC_CIR_YR",
+      "type": "integer",
+      "description": "Special Circumstances Year",
+      "x-position": 166,
+      "x-guide": {
+        "field": 166,
+        "column": "FD",
+        "title": "Special Circumstances Year",
+        "length": "This entry has a fixed length and should appear as a four-digit number."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    },
+    {
+      "name": "SPC_CIR_TXT",
+      "type": "string",
+      "description": "Special Circumstances Text",
+      "x-position": 167,
+      "x-guide": {
+        "field": 167,
+        "column": "FE",
+        "title": "Special Circumstances Text",
+        "length": "This entry has a variable length and can contain up to 50 alphanumeric characters."
+      },
+      "x-csv-quoted": "empty",
+      "x-observed": {
+        "leon_nonblank": 0,
+        "duval_nonblank": 0
+      },
+      "x-status": "documented"
+    }
+  ],
+  "missingValues": [
+    ""
+  ],
+  "x-inherited-observations-vintage": "x-observed values come from the 2026 preliminary files and are kept for comparison.",
+  "x-quick-reference-aliases": {
+    "AV_ WRKNG_WTRFNT": "AV_WRKNG_WTRFNT",
+    "R_PAGE2": "OR_PAGE2"
+  }
+}

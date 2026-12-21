@@ -1,0 +1,28 @@
+{
+  "version": "retained-geometry-fallback-v1",
+  "input_public_projection_sha256": "a7def252d076be621ed0b505bbb0a6863afb33b01fd7c943298eaac51bcc8786",
+  "input_capture_sha256": "42cdb73ab2442eb9ac9eaf6780aa74514b76ba4f60cac0468d25ec5fbb2ffaa2",
+  "source_tiger_sha256": "dd178ccb9c5324492c22ef82c78bfbfe95ebf5248463eeb85d54b00983d85b3c",
+  "source_duval_geometry_sha256": "a7991a759d3b43c70aec32f1d90d0465346c7fecfc73f9ce802236db12d60071",
+  "independent_review_script_sha256": "e4acddb211b2f93c3a15469ae006b6aa1a0baad6d5ee4966107dac83f64fa5e8",
+  "rule": "Only for parcels whose recorded tract is not in the 2024 tract map: exactly one tract contains the parcel's interior point, at least 99% parcel-area overlap and released-tract coverage, no material overlap with another tract, and the interior point at least 10m from the boundary. Applies only to the fixed set of records listed here.",
+  "corrections": [
+    {
+      "county": "duval",
+      "recorded_tract": "12031010600",
+      "assigned_tract": "12031010602",
+      "housing_parcels": 24,
+      "known_units": 24,
+      "public_named_parcels": 0,
+      "minimum_overlap_share_observed": 0.9999999999999996,
+      "minimum_interior_boundary_clearance_m_observed": 1054.1584807374898
+    }
+  ],
+  "limits": [
+    "Geometry-derived analytical assignment; original recorded tract and raw database values remain preserved.",
+    "These are practical cutoffs; they do not measure location accuracy.",
+    "County parcel shapes (September 2026) and Census TIGER 2024 boundaries come from different years.",
+    "Valid recorded-tract disagreements and boundary/split cases were not reassigned.",
+    "If any input file changes, this fixed set of corrections no longer applies; it is not a general rule for future data."
+  ]
+}

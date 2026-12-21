@@ -1,0 +1,552 @@
+.survey-fig .fig-tools {
+  align-items: flex-end;
+}
+.survey-fig .fig-tools .field select {
+  min-width: 13rem;
+}
+.survey-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 11.5rem;
+  gap: 1rem 2rem;
+  align-items: end;
+  margin-bottom: 1.1rem;
+  min-height: 7.5rem;
+}
+.survey-headline {
+  display: flex;
+  align-items: flex-end;
+  gap: 1.1rem;
+  opacity: 0;
+  transition: opacity 420ms var(--ease);
+}
+.survey-headline.is-on {
+  opacity: 1;
+}
+.survey-num {
+  position: relative;
+  flex: none;
+  font-size: clamp(3.6rem, 2rem + 5vw, 6.4rem);
+  color: var(--ink);
+  padding-top: 0.9rem;
+}
+.survey-about {
+  position: absolute;
+  top: 0;
+  left: 0.1rem;
+  font-family: var(--mono);
+  font-size: var(--t-label);
+  font-weight: 500;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.survey-pct {
+  font-size: 0.5em;
+  letter-spacing: 0;
+  margin-left: 0.04em;
+}
+.survey-sentence {
+  max-width: 19rem;
+  padding-bottom: 0.45rem;
+  font-size: 1.0625rem;
+  line-height: 1.38;
+  color: var(--ink-2);
+}
+.survey-sentence b {
+  color: var(--ink);
+}
+.survey-none {
+  max-width: 24rem;
+  font-size: 1.0625rem;
+}
+.survey-locator {
+  display: grid;
+  gap: 0.2rem;
+  justify-items: center;
+}
+.survey-locator .label {
+  font-size: 0.625rem;
+  text-align: center;
+}
+
+.survey-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+.survey-foot .seg {
+  background: var(--sheet);
+}
+.survey-foot .seg button {
+  min-height: 2rem;
+}
+.survey-exact {
+  display: grid;
+  gap: 0.9rem;
+  align-content: start;
+  min-height: 21rem;
+  animation: hh-in 320ms var(--ease-out) both;
+}
+.survey-picture[hidden] {
+  display: none;
+}
+
+@media (max-height: 899px) {
+  .scrolly.is-pinned .survey-top {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    margin-bottom: 0.6rem;
+  }
+  .scrolly.is-pinned .survey-locator {
+    display: none;
+  }
+  .scrolly.is-pinned .survey-num {
+    font-size: 3.4rem;
+  }
+  .scrolly.is-pinned .survey-fig .fig-head {
+    padding-block: 0.6rem;
+  }
+  .scrolly.is-pinned .survey-exact {
+    min-height: 17rem;
+  }
+}
+@media (max-height: 799px) {
+  .scrolly.is-pinned .survey-exact .note {
+    font-size: 0.8125rem;
+  }
+}
+@media (max-width: 620px) {
+  .survey-top {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .survey-locator {
+    max-width: 12rem;
+    justify-items: start;
+  }
+  .survey-headline {
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+  }
+}
+
+.hh svg {
+  display: block;
+  overflow: visible;
+}
+.hh-rest {
+  fill: var(--data-light);
+}
+.hh-30,
+.hh-50 {
+  fill: var(--data-light);
+  transition: fill 520ms var(--ease);
+}
+.hh-30.is-on,
+.hh-50.is-30 {
+  fill: var(--data-mid);
+}
+.hh-50.is-on {
+  fill: var(--data);
+}
+.hh-out {
+  fill: none;
+  stroke: var(--ink-3);
+  stroke-width: 0.8;
+}
+.hh-dim line {
+  stroke: var(--ink-3);
+  stroke-width: 1;
+}
+.hh-dim .an-text {
+  fill: var(--ink-2);
+}
+.hh-dim.is-strong line {
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+.hh-dim.is-strong .an-text {
+  fill: var(--ink);
+  font-weight: 650;
+}
+.hh-dim {
+  animation: hh-in 420ms var(--ease-out) both;
+}
+@keyframes hh-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+.hh-band rect {
+  fill: var(--signal);
+  fill-opacity: 0.2;
+}
+.hh-band line {
+  stroke: var(--signal);
+  stroke-width: 1.5;
+}
+.hh-band {
+  animation: hh-in 420ms var(--ease-out) both;
+}
+.hh-legend {
+  margin-top: 0.4rem;
+}
+.hh-sw-out {
+  background: transparent;
+  border-color: var(--ink-3);
+}
+.hh-sw-band {
+  background: color-mix(in srgb, var(--signal) 22%, transparent);
+  border-color: var(--signal);
+}
+
+.beat-aside {
+  padding: 0.65rem 0.85rem 0.7rem;
+  background: var(--sheet);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--ink);
+  font-size: var(--t-small);
+  line-height: 1.5;
+}
+.scene-choice {
+  margin: 0.4rem 0 0;
+  padding: 0;
+  border: 0;
+  display: grid;
+  gap: 0.45rem;
+  justify-items: start;
+}
+
+.counts3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.counts3 > li {
+  display: grid;
+  align-content: start;
+  gap: 0.35rem;
+  padding: 0.25rem 1.5rem 0.5rem;
+  border-left: 1px solid var(--hair);
+}
+.counts3 > li:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+.counts3-num {
+  margin-top: 0.5rem;
+  font-size: clamp(2.6rem, 1.6rem + 2.6vw, 4.2rem);
+}
+.counts3-unit {
+  font-weight: 650;
+  line-height: 1.25;
+}
+.counts3-text {
+  color: var(--ink-2);
+  max-width: 22rem;
+}
+.counts3-art {
+  width: 100%;
+  max-width: 19rem;
+  margin: 0.6rem 0 0.3rem;
+}
+.counts3-art path {
+  vector-effect: non-scaling-stroke;
+}
+.counts3-outline {
+  fill: #f2f2f0;
+  stroke: var(--ink-2);
+  stroke-width: 1.2;
+}
+.counts3-art.is-dashed .counts3-outline {
+  fill: var(--data-wash);
+  stroke-dasharray: 5 4;
+}
+.counts3-parcel {
+  fill: var(--data-wash);
+  stroke: var(--data-mid);
+  stroke-width: 0.6;
+}
+@media (max-width: 820px) {
+  .counts3 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .counts3 > li {
+    padding: 1.1rem 0;
+    border-left: 0;
+    border-top: 1px solid var(--hair);
+  }
+  .counts3 > li:first-child {
+    border-top: 0;
+    padding-top: 0;
+  }
+}
+
+.names-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(17rem, 5fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+.names-legend {
+  margin-top: 0.6rem;
+}
+.names-sw-tract {
+  background: #f2f2f0;
+  border: 1px dashed var(--ink-3);
+}
+.names-list {
+  display: grid;
+  gap: 0.75rem;
+  min-width: 0;
+}
+.names-rows {
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+
+  min-height: 15.6rem;
+}
+.names-list .pager {
+  margin-top: 0;
+}
+.names-rows button {
+  appearance: none;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.15rem 0.75rem;
+  width: 100%;
+  padding: 0.5rem 0.6rem 0.55rem 0.7rem;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  border-left: 3px solid transparent;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+.names-rows button:hover {
+  background: var(--well);
+}
+.names-rows button[aria-pressed="true"] {
+  background: var(--signal-pale);
+  border-left-color: var(--signal);
+}
+.names-name {
+  font-family: var(--sans);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.names-bar {
+  grid-column: 1 / -1;
+  height: 3px;
+  background: var(--paper-2);
+}
+.names-bar i {
+  display: block;
+  height: 100%;
+  background: var(--data);
+}
+.names-rows button[aria-pressed="true"] .names-bar i {
+  background: var(--signal);
+}
+.names-empty {
+  padding: 0.9rem 0.7rem;
+  font-size: var(--t-small);
+  color: var(--ink-3);
+}
+.names-picked {
+  padding: 0.8rem 0.9rem;
+  border-left: 3px solid var(--signal);
+  background: var(--signal-pale);
+}
+.names-picked-name {
+  margin: 0.2rem 0 0.3rem;
+  font-family: var(--sans);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 900px) {
+  .names-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.example-further {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--ink);
+}
+.example-further-head {
+  display: grid;
+  gap: 0.5rem;
+}
+.example-further-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+@media (min-width: 1180px) {
+  .example-further-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+.among-say {
+  max-width: 34rem;
+  font-size: 1.0625rem;
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+.among-say b {
+  color: var(--ink);
+}
+.among-plot {
+  margin-top: 0.9rem;
+  padding: 0.5rem 0.75rem 0.25rem;
+  background: var(--well);
+  border: 1px solid var(--hair);
+}
+.among-plot svg {
+  display: block;
+  overflow: visible;
+}
+.among-tick {
+  stroke: var(--data);
+  stroke-opacity: 0.5;
+  stroke-width: 1.5;
+}
+.among-mine {
+  stroke: var(--signal);
+  stroke-width: 2.5;
+}
+.among-mine-dot {
+  fill: var(--signal);
+  stroke: var(--well);
+  stroke-width: 2;
+}
+.among-band {
+  fill: var(--signal);
+  fill-opacity: 0.16;
+}
+.among .an-halo {
+  stroke: var(--well);
+}
+.among-legend {
+  margin: 0.5rem 0 1rem;
+}
+.among-key-tick,
+.among-key-mine {
+  display: inline-block;
+  width: 2px;
+  height: 0.9rem;
+  background: var(--data);
+  opacity: 0.6;
+}
+.among-key-mine {
+  width: 3px;
+  background: var(--signal);
+  opacity: 1;
+}
+.among-key-band {
+  background: color-mix(in srgb, var(--signal) 16%, transparent);
+}
+.among .limit {
+  margin-bottom: 1.1rem;
+}
+.among .note {
+  margin-top: 0.6rem;
+}
+.across-body {
+  display: grid;
+  gap: 1rem;
+}
+.across .named-where {
+  grid-template-columns: minmax(0, 1fr);
+}
+.example-carry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem 2rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--ink);
+  background: var(--sheet);
+}
+.example-carry > div:first-child {
+  display: grid;
+  gap: 0.25rem;
+  flex: 1 1 22rem;
+  max-width: 44rem;
+}
+
+.hforms {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--ink);
+  scroll-margin-top: 1rem;
+}
+.hforms > li {
+
+  display: grid;
+  grid-row: span 6;
+  grid-template-rows: subgrid;
+  align-content: start;
+  gap: 0.2rem;
+  padding: 0 1rem 1.2rem 1rem;
+  border-left: 1px solid var(--hair);
+}
+.hforms > li:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.hform {
+  width: auto;
+  max-width: 100%;
+  height: 6.75rem;
+  aspect-ratio: 160 / 130;
+}
+.hform polygon,
+.hform polyline {
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+}
+.hform-parcel {
+  fill: var(--data-wash);
+  stroke: var(--data-mid);
+  stroke-width: 1.2;
+}
+.hform-top {
+  fill: #ffffff;
+  stroke: var(--ink);
+  stroke-width: 1;
+}
+.hform-side-a {
+  fill: #e4e4e0;
+  stroke: var(--ink);
+  stroke-width: 1;
+}
+.hform-side-b {
+  fill: #cbcbc7;
+  stroke: var(--ink);
+  stroke-width: 1;
+}
+.hform-line {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 0.6;
+}
+.hforms-name {
+  font-weight: 650;
+  line-height: 1.25;
+}
+.hforms-count {
+  margin-top: 0.4rem;
+  font-size: var(--t-small);
+  line-height: 1.45;
+}

@@ -1,0 +1,91 @@
+.scrolly.is-pinned {
+  display: grid;
+  grid-template-columns: minmax(0, 4.4fr) minmax(0, 7.6fr);
+  column-gap: clamp(2rem, 4vw, 4.5rem);
+}
+.scrolly.is-pinned.is-left {
+  grid-template-columns: minmax(0, 7.6fr) minmax(0, 4.4fr);
+}
+.scrolly.is-pinned.is-left .scrolly-stage {
+  order: -1;
+}
+.scrolly-beat {
+  display: grid;
+  gap: 0.8rem;
+  align-content: start;
+  scroll-margin-top: 2rem;
+}
+.scrolly-beat:focus {
+  outline: none;
+}
+.scrolly.is-pinned .scrolly-beat {
+  min-height: 82vh;
+  padding-top: 28vh;
+
+  opacity: 0.88;
+  transition: opacity 360ms var(--ease);
+  scroll-margin-top: -18vh;
+}
+.scrolly.is-pinned .scrolly-beat.is-on {
+  opacity: 1;
+}
+.scrolly.is-pinned .scrolly-beat:not(.is-on) .scrolly-kicker,
+.scrolly.is-pinned .scrolly-beat:not(.is-on) .label {
+  color: var(--ink-2);
+}
+
+.scrolly.is-pinned .scrolly-beat:last-child {
+  min-height: 122vh;
+}
+.scrolly-kicker {
+  color: var(--signal-ink);
+}
+.scrolly-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: grid;
+
+  align-content: safe center;
+  padding-block: 1.25rem;
+  min-width: 0;
+}
+
+.scrolly.is-pinned .scrolly-beats {
+  --spine: clamp(1.25rem, 2.2vw, 2.25rem);
+  position: relative;
+  padding-left: var(--spine);
+  border-left: 1px solid var(--rule);
+}
+.scrolly.is-pinned .scrolly-beat {
+  position: relative;
+}
+.scrolly.is-pinned .scrolly-beat::before {
+  content: "";
+  position: absolute;
+  left: calc(-1 * var(--spine) - 5px);
+  top: calc(28vh + 0.15rem);
+  width: 9px;
+  height: 9px;
+  border: 1px solid var(--ink-3);
+  background: var(--bg);
+  transition:
+    background 300ms,
+    border-color 300ms;
+}
+.scrolly.is-pinned .scrolly-beat.is-on::before {
+  border-color: var(--signal);
+  background: var(--signal);
+}
+.scrolly.is-inline .scrolly-beats {
+  display: grid;
+  gap: 2.75rem;
+}
+.scrolly-inline-figure {
+  margin-top: 1.25rem;
+  min-width: 0;
+}
+
+.scrolly-beat:target .scrolly-kicker {
+  animation: landed-text 2.4s var(--ease) 1;
+}

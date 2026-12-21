@@ -1,0 +1,1641 @@
+{
+ "workedExample": {
+  "county": "Leon",
+  "tract": "20.08",
+  "tractId": "12073002008",
+  "parcelId": "213304  A0010",
+  "recordedName": "STRINGER VENTURES LLC",
+  "companyNumber": "L11000015926",
+  "companyName": "STRINGER VENTURES, LLC"
+ },
+ "totals": {
+  "publicOffices": 5,
+  "coreSources": 5,
+  "alsoChecked": 7,
+  "feesPaid": 0,
+  "tracts": 298
+ },
+ "privacy": "People's names and all addresses are blanked (█) in every raw record shown.",
+ "sources": [
+  {
+   "id": "state-roll",
+   "name": "Statewide property roll",
+   "custodian": "Florida Department of Revenue",
+   "whatItIs": "Every county sends the state its property roll, and the state republishes all of them in one format: one row per parcel with its use, number of homes, owner name and Census block.",
+   "links": [
+    {
+     "label": "Tax Roll Data Files",
+     "url": "https://floridarevenue.com/property/dataportal/Pages/default.aspx?path=/property/dataportal/Documents/PTO%20Data%20Portal/Tax%20Roll%20Data%20Files"
+    },
+    {
+     "label": "2026 file layout guide (PDF)",
+     "url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/User%20Guides/2026%20Users%20guide%20and%20quick%20reference/2026_NAL_SDF_NAP_Users_Guide.pdf"
+    },
+    {
+     "label": "Data Portal",
+     "url": "https://floridarevenue.com/property/Pages/DataPortal.aspx"
+    }
+   ],
+   "method": "Direct download from the state's public data portal. No login, no fee.",
+   "columns": 167,
+   "became": "The 428,834 housing parcels in the analysis, with their homes, recorded names and Census tracts.",
+   "catches": [
+    {
+     "fact": "The state cuts owner names off at 30 characters. In Duval, 23,118 names lose their company ending (INC, LLC, TRUST). The county files keep the full name, and the site shows the two side by side, but our counts still use the state's names, so some look cut off.",
+     "cite": "this record"
+    },
+    {
+     "fact": "Only the newest version of the roll stays online. When Duval's final roll was posted on September 29, 2026, the preliminary files disappeared the same day, so we saved our own copy.",
+     "cite": "this record"
+    },
+    {
+     "fact": "The state's sales file has no names at all and covers only about 18 months, so sales history comes from the counties instead.",
+     "cite": "this record"
+    }
+   ],
+   "refresh": {
+    "cadence": "Once a year: a preliminary roll in summer, then the final roll in the fall.",
+    "checkUrl": "https://floridarevenue.com/property/dataportal/Pages/default.aspx?path=/property/dataportal/Documents/PTO%20Data%20Portal/Tax%20Roll%20Data%20Files",
+    "status": "automatic"
+   },
+   "onSite": "One single-family home in Leon tract 20.08, recorded to STRINGER VENTURES LLC.",
+   "handed": {
+    "downloads": "2 roll files",
+    "database": "parcel tables",
+    "api": "places and parcels",
+    "site": "every chapter"
+   },
+   "files": [
+    {
+     "file": "duval_nal_2026.zip",
+     "url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Tax%20Roll%20Data%20Files/NAL/2026F/Duval%2026%20Final%20NAL%202026.zip",
+     "bytes": 29573563,
+     "published": "Tue, 29 Sep 2026 13:51:22 GMT",
+     "downloaded": "2026-11-10",
+     "rows": 404069
+    },
+    {
+     "file": "leon_nal_2026.zip",
+     "url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Tax%20Roll%20Data%20Files/NAL/2026F/Leon%2047%20Final%20NAL%202026.zip",
+     "bytes": 8067861,
+     "published": "Wed, 14 Oct 2026 12:36:44 GMT",
+     "downloaded": "2026-11-10",
+     "rows": 111823
+    }
+   ],
+   "rawRecord": {
+    "columnCount": 167,
+    "columns": [
+     {
+      "column": "CO_NO",
+      "value": "47"
+     },
+     {
+      "column": "PARCEL_ID",
+      "value": "213304  A0010",
+      "meaning": "Parcel ID. The two spaces are part of the ID."
+     },
+     {
+      "column": "FILE_T",
+      "value": "R"
+     },
+     {
+      "column": "ASMNT_YR",
+      "value": "2026"
+     },
+     {
+      "column": "BAS_STRT",
+      "value": "01"
+     },
+     {
+      "column": "ATV_STRT",
+      "value": "1"
+     },
+     {
+      "column": "GRP_NO",
+      "value": "5"
+     },
+     {
+      "column": "DOR_UC",
+      "value": "001",
+      "meaning": "State use code. 001 = single-family home, so it counts as housing."
+     },
+     {
+      "column": "PA_UC",
+      "value": "07"
+     },
+     {
+      "column": "SPASS_CD",
+      "value": ""
+     },
+     {
+      "column": "JV",
+      "value": "109870"
+     },
+     {
+      "column": "JV_CHNG",
+      "value": ""
+     },
+     {
+      "column": "JV_CHNG_CD",
+      "value": ""
+     },
+     {
+      "column": "AV_SD",
+      "value": "109870"
+     },
+     {
+      "column": "AV_NSD",
+      "value": "109870"
+     },
+     {
+      "column": "TV_SD",
+      "value": "109870"
+     },
+     {
+      "column": "TV_NSD",
+      "value": "109870"
+     },
+     {
+      "column": "JV_HMSTD",
+      "value": ""
+     },
+     {
+      "column": "AV_HMSTD",
+      "value": ""
+     },
+     {
+      "column": "JV_NON_HMSTD_RESD",
+      "value": "109870"
+     },
+     {
+      "column": "AV_NON_HMSTD_RESD",
+      "value": "109870"
+     },
+     {
+      "column": "JV_RESD_NON_RESD",
+      "value": ""
+     },
+     {
+      "column": "AV_RESD_NON_RESD",
+      "value": ""
+     },
+     {
+      "column": "JV_CLASS_USE",
+      "value": ""
+     },
+     {
+      "column": "AV_CLASS_USE",
+      "value": ""
+     },
+     {
+      "column": "JV_H2O_RECHRGE",
+      "value": ""
+     },
+     {
+      "column": "AV_H2O_RECHRGE",
+      "value": ""
+     },
+     {
+      "column": "JV_CONSRV_LND",
+      "value": ""
+     },
+     {
+      "column": "AV_CONSRV_LND",
+      "value": ""
+     },
+     {
+      "column": "JV_HIST_COM_PROP",
+      "value": ""
+     },
+     {
+      "column": "AV_HIST_COM_PROP",
+      "value": ""
+     },
+     {
+      "column": "JV_HIST_SIGNF",
+      "value": ""
+     },
+     {
+      "column": "AV_HIST_SIGNF",
+      "value": ""
+     },
+     {
+      "column": "JV_WRKNG_WTRFNT",
+      "value": ""
+     },
+     {
+      "column": "AV_WRKNG_WTRFNT",
+      "value": ""
+     },
+     {
+      "column": "NCONST_VAL",
+      "value": "0"
+     },
+     {
+      "column": "DEL_VAL",
+      "value": "0"
+     },
+     {
+      "column": "PAR_SPLT",
+      "value": ""
+     },
+     {
+      "column": "DISTR_CD",
+      "value": ""
+     },
+     {
+      "column": "DISTR_YR",
+      "value": ""
+     },
+     {
+      "column": "LND_VAL",
+      "value": "12000"
+     },
+     {
+      "column": "LND_UNTS_CD",
+      "value": "5"
+     },
+     {
+      "column": "NO_LND_UNTS",
+      "value": "1"
+     },
+     {
+      "column": "LND_SQFOOT",
+      "value": "3485"
+     },
+     {
+      "column": "DT_LAST_INSPT",
+      "value": "0424"
+     },
+     {
+      "column": "IMP_QUAL",
+      "value": "3  "
+     },
+     {
+      "column": "CONST_CLASS",
+      "value": ""
+     },
+     {
+      "column": "EFF_YR_BLT",
+      "value": "1984"
+     },
+     {
+      "column": "ACT_YR_BLT",
+      "value": "1984",
+      "meaning": "Year built."
+     },
+     {
+      "column": "TOT_LVG_AREA",
+      "value": "938"
+     },
+     {
+      "column": "NO_BULDNG",
+      "value": "1"
+     },
+     {
+      "column": "NO_RES_UNTS",
+      "value": "1",
+      "meaning": "Number of homes on the parcel."
+     },
+     {
+      "column": "SPEC_FEAT_VAL",
+      "value": "620"
+     },
+     {
+      "column": "MULTI_PAR_SAL1",
+      "value": ""
+     },
+     {
+      "column": "QUAL_CD1",
+      "value": ""
+     },
+     {
+      "column": "VI_CD1",
+      "value": ""
+     },
+     {
+      "column": "SALE_PRC1",
+      "value": ""
+     },
+     {
+      "column": "SALE_YR1",
+      "value": ""
+     },
+     {
+      "column": "SALE_MO1",
+      "value": ""
+     },
+     {
+      "column": "OR_BOOK1",
+      "value": ""
+     },
+     {
+      "column": "OR_PAGE1",
+      "value": ""
+     },
+     {
+      "column": "CLERK_NO1",
+      "value": ""
+     },
+     {
+      "column": "SAL_CHNG_CD1",
+      "value": ""
+     },
+     {
+      "column": "MULTI_PAR_SAL2",
+      "value": ""
+     },
+     {
+      "column": "QUAL_CD2",
+      "value": ""
+     },
+     {
+      "column": "VI_CD2",
+      "value": ""
+     },
+     {
+      "column": "SALE_PRC2",
+      "value": ""
+     },
+     {
+      "column": "SALE_YR2",
+      "value": ""
+     },
+     {
+      "column": "SALE_MO2",
+      "value": ""
+     },
+     {
+      "column": "OR_BOOK2",
+      "value": ""
+     },
+     {
+      "column": "OR_PAGE2",
+      "value": ""
+     },
+     {
+      "column": "CLERK_NO2",
+      "value": ""
+     },
+     {
+      "column": "SAL_CHNG_CD2",
+      "value": ""
+     },
+     {
+      "column": "OWN_NAME",
+      "value": "STRINGER VENTURES LLC",
+      "meaning": "Recorded owner name (the state cuts names at 30 characters)."
+     },
+     {
+      "column": "OWN_ADDR1",
+      "value": "████████",
+      "hidden": true
+     },
+     {
+      "column": "OWN_ADDR2",
+      "value": ""
+     },
+     {
+      "column": "OWN_CITY",
+      "value": "████████",
+      "hidden": true
+     },
+     {
+      "column": "OWN_STATE",
+      "value": "████████",
+      "hidden": true
+     },
+     {
+      "column": "OWN_ZIPCD",
+      "value": "████████",
+      "hidden": true
+     },
+     {
+      "column": "OWN_STATE_DOM",
+      "value": ""
+     },
+     {
+      "column": "FIDU_NAME",
+      "value": ""
+     },
+     {
+      "column": "FIDU_ADDR1",
+      "value": ""
+     },
+     {
+      "column": "FIDU_ADDR2",
+      "value": ""
+     },
+     {
+      "column": "FIDU_CITY",
+      "value": ""
+     },
+     {
+      "column": "FIDU_STATE",
+      "value": ""
+     },
+     {
+      "column": "FIDU_ZIPCD",
+      "value": ""
+     },
+     {
+      "column": "FIDU_CD",
+      "value": ""
+     },
+     {
+      "column": "S_LEGAL",
+      "value": "████████",
+      "hidden": true
+     },
+     {
+      "column": "APP_STAT",
+      "value": ""
+     },
+     {
+      "column": "CO_APP_STAT",
+      "value": ""
+     },
+     {
+      "column": "MKT_AR",
+      "value": "9"
+     },
+     {
+      "column": "NBRHD_CD",
+      "value": "21330400"
+     },
+     {
+      "column": "PUBLIC_LND",
+      "value": ""
+     },
+     {
+      "column": "TAX_AUTH_CD",
+      "value": "1"
+     },
+     {
+      "column": "TWN",
+      "value": "01N"
+     },
+     {
+      "column": "RNG",
+      "value": "01W"
+     },
+     {
+      "column": "SEC",
+      "value": "33"
+     },
+     {
+      "column": "CENSUS_BK",
+      "value": "120730020081",
+      "meaning": "Census block. The first 11 digits are the tract ID that links to the survey."
+     },
+     {
+      "column": "PHY_ADDR1",
+      "value": "████████",
+      "hidden": true
+     },
+     {
+      "column": "PHY_ADDR2",
+      "value": ""
+     },
+     {
+      "column": "PHY_CITY",
+      "value": "TALLAHASSEE"
+     },
+     {
+      "column": "PHY_ZIPCD",
+      "value": "████████",
+      "hidden": true
+     },
+     {
+      "column": "ALT_KEY",
+      "value": "212840  D0011"
+     },
+     {
+      "column": "ASS_TRNSFR_FG",
+      "value": ""
+     },
+     {
+      "column": "PREV_HMSTD_OWN",
+      "value": ""
+     },
+     {
+      "column": "ASS_DIF_TRNS",
+      "value": ""
+     },
+     {
+      "column": "CONO_PRV_HM",
+      "value": ""
+     },
+     {
+      "column": "PARCEL_ID_PRV_HMSTD",
+      "value": ""
+     },
+     {
+      "column": "YR_VAL_TRNSF",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_01",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_02",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_03",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_04",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_05",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_06",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_07",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_08",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_09",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_10",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_11",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_12",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_13",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_14",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_15",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_16",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_17",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_18",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_19",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_20",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_21",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_22",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_23",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_24",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_25",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_26",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_27",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_28",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_29",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_30",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_31",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_32",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_33",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_34",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_35",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_36",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_37",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_38",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_39",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_40",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_41",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_42",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_43",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_44",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_45",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_46",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_47",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_48",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_80",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_81",
+      "value": ""
+     },
+     {
+      "column": "EXMPT_82",
+      "value": ""
+     },
+     {
+      "column": "SEQ_NO",
+      "value": "73077"
+     },
+     {
+      "column": "RS_ID",
+      "value": "2E5A"
+     },
+     {
+      "column": "MP_ID",
+      "value": "004E9AEB"
+     },
+     {
+      "column": "STATE_PAR_ID",
+      "value": "C47-000-515-1467-7"
+     },
+     {
+      "column": "SPC_CIR_CD",
+      "value": ""
+     },
+     {
+      "column": "SPC_CIR_YR",
+      "value": ""
+     },
+     {
+      "column": "SPC_CIR_TXT",
+      "value": ""
+     }
+    ],
+    "line": "47,213304  A0010,R,2026,01,1,5,001,07,,109870,,,109870,109870,109870,109870,,,109870,109870,,,,,,,,,,,,,,,0,0,,,,12000,5,1,3485,0424,3  ,,1984,1984,938,1,1,620,,,,,,,,,,,,,,,,,,,,,STRINGER VENTURES LLC,████████,,████████,████████,████████,,,,,,,,,████████,,,9,21330400,,1,01N,01W,33,120730020081,████████,,TALLAHASSEE,████████,212840  D0011,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,73077,2E5A,004E9AEB,C47-000-515-1467-7,,,"
+   }
+  },
+  {
+   "id": "county",
+   "name": "County property appraisers",
+   "custodian": "Duval County Property Appraiser · Leon County Property Appraiser · Tallahassee-Leon GIS",
+   "whatItIs": "Each county's own property office publishes its full records: complete owner names, sales going back decades, and the outline of every parcel.",
+   "links": [
+    {
+     "label": "Duval data offerings",
+     "url": "https://www.jacksonville.gov/departments/property-appraiser/data-offerings"
+    },
+    {
+     "label": "Leon downloads",
+     "url": "https://www.leonpa.gov/Downloads"
+    },
+    {
+     "label": "Tallahassee-Leon GIS open data",
+     "url": "https://geodata-tlcgis.opendata.arcgis.com/"
+    }
+   ],
+   "method": "Direct downloads from each county's website. No login, no fee.",
+   "pulled": [
+    {
+     "what": "Duval real-estate, sales and parcel-shape files (as of September 1, 2026)",
+     "detail": "405,722 parcels; 3,492,793 sale rows; 408,209 shapes",
+     "cite": "this record"
+    },
+    {
+     "what": "Leon certified roll, full sales history and parcel shapes (downloaded September 28, 2026)",
+     "detail": "111,869 roll rows; 496,527 sales-history rows; 113,578 shapes",
+     "cite": "this record"
+    }
+   ],
+   "became": "Full owner names for checking the state file, 39,562 parcel outlines on the map, and transfer history from 2012 to 2026.",
+   "catches": [
+    {
+     "fact": "Duval's sales file has no buyer column, and it repeats every sale once per owner: 3,492,793 rows are really 2,187,744 sales.",
+     "cite": "this record"
+    },
+    {
+     "fact": "Leon's parcel IDs contain spaces that matter. Filling them with zeros, the usual cleanup, gives two different parcels the same ID in 13 cases.",
+     "cite": "this record"
+    },
+    {
+     "fact": "Duval keeps only about 11 months of files online, so we saved our own copy.",
+     "cite": "this record"
+    }
+   ],
+   "refresh": {
+    "cadence": "Duval posts new files monthly. Leon regenerates its files on some days and updates its map layer every weekday.",
+    "checkUrl": "https://www.jacksonville.gov/departments/property-appraiser/data-offerings",
+    "status": "manual"
+   },
+   "onSite": "The same townhouse, with its full owner name and its 2011 warranty-deed sale, in \"Follow the records\".",
+   "handed": {
+    "downloads": "the September 2026 county extracts",
+    "database": "sales and outlines",
+    "api": "transfers and parcel shapes",
+    "site": "Follow the records"
+   },
+   "rawRecord": {
+    "columnCount": 62,
+    "columns": [
+     {
+      "column": "PARID",
+      "value": "213304  A0010",
+      "meaning": "Same parcel ID as the state file, spaces included."
+     },
+     {
+      "column": "OWNER1",
+      "value": "STRINGER VENTURES LLC",
+      "meaning": "Full owner name. The county keeps names the state file would cut."
+     },
+     {
+      "column": "OWNER2",
+      "value": ""
+     },
+     {
+      "column": "ADDRESS1",
+      "value": "████████",
+      "hidden": true
+     },
+     {
+      "column": "ADDRESS2",
+      "value": "████████",
+      "hidden": true
+     },
+     {
+      "column": "ADDRESS3",
+      "value": ""
+     },
+     {
+      "column": "ADDRESS4",
+      "value": ""
+     },
+     {
+      "column": "LEGAL1",
+      "value": "████████",
+      "hidden": true
+     },
+     {
+      "column": "LEGAL2",
+      "value": "████████",
+      "hidden": true
+     },
+     {
+      "column": "LEGAL3",
+      "value": "████████",
+      "hidden": true
+     },
+     {
+      "column": "LEGAL4",
+      "value": ""
+     },
+     {
+      "column": "LEGAL5",
+      "value": ""
+     },
+     {
+      "column": "LEGAL6",
+      "value": ""
+     },
+     {
+      "column": "LOCATION",
+      "value": "████████",
+      "hidden": true
+     },
+     {
+      "column": "HOUSENBR",
+      "value": "████████",
+      "hidden": true
+     },
+     {
+      "column": "DIRECTION",
+      "value": ""
+     },
+     {
+      "column": "STREET",
+      "value": "████████",
+      "hidden": true
+     },
+     {
+      "column": "ZIP",
+      "value": "████████",
+      "hidden": true
+     },
+     {
+      "column": "BASE_SQ_FEET",
+      "value": "904"
+     },
+     {
+      "column": "AUX_SQ_FEET",
+      "value": "72"
+     },
+     {
+      "column": "NUMBER_OF_BLDGS",
+      "value": "1"
+     },
+     {
+      "column": "YRBLT",
+      "value": "1984"
+     },
+     {
+      "column": "PARENT_PARCEL",
+      "value": "212840  D0011"
+     },
+     {
+      "column": "TAX_DISTRICT",
+      "value": "1"
+     },
+     {
+      "column": "SALE_DATE1",
+      "value": "02/2011",
+      "meaning": "Most recent recorded sale (month/year)."
+     },
+     {
+      "column": "SALES_PRICE1",
+      "value": "825000"
+     },
+     {
+      "column": "BOOK1",
+      "value": "4216"
+     },
+     {
+      "column": "PAGE1",
+      "value": "579"
+     },
+     {
+      "column": "VAC_IMP1",
+      "value": "I"
+     },
+     {
+      "column": "INST1",
+      "value": "WD",
+      "meaning": "Deed type: WD = warranty deed."
+     },
+     {
+      "column": "QUAL1",
+      "value": "05 "
+     },
+     {
+      "column": "SALE_DATE_2",
+      "value": "07/2009"
+     },
+     {
+      "column": "SALES_PRICE_2",
+      "value": "100"
+     },
+     {
+      "column": "BOOK2",
+      "value": "4012"
+     },
+     {
+      "column": "PAGE2",
+      "value": "769"
+     },
+     {
+      "column": "VAC_IMP2",
+      "value": "I"
+     },
+     {
+      "column": "INST2",
+      "value": "QC"
+     },
+     {
+      "column": "QUAL2",
+      "value": "11 "
+     },
+     {
+      "column": "CERT_MKT_VALUE",
+      "value": "109870"
+     },
+     {
+      "column": "CERT_BLDG_VALUE",
+      "value": "97870"
+     },
+     {
+      "column": "CERT_LAND_VALUE",
+      "value": "12000"
+     },
+     {
+      "column": "CERT. AG VALUE",
+      "value": "0"
+     },
+     {
+      "column": "CERT_EXEMPT_VALUE",
+      "value": "0"
+     },
+     {
+      "column": "CERT_TAXABLE_VALUE",
+      "value": "109870"
+     },
+     {
+      "column": "CERT_SOH_VALUE",
+      "value": "109870"
+     },
+     {
+      "column": "CERT_PARENT_ID",
+      "value": "212840  D0011"
+     },
+     {
+      "column": "CERT_UPLOAD_DATE",
+      "value": "09/28/2026"
+     },
+     {
+      "column": "PROPERTY_USE_DESC",
+      "value": "0107 - Townhouse",
+      "meaning": "County use code 0107. The state code is \"0\" + its first two digits = 001."
+     },
+     {
+      "column": "INSTRUMENT_DESC1",
+      "value": "WARRANTY DEED"
+     },
+     {
+      "column": "INSTRUMENT_DESC2",
+      "value": "QUIT CLAIM"
+     },
+     {
+      "column": "DIFFERENTIAL",
+      "value": "0"
+     },
+     {
+      "column": "CERT_SCHOOL_EXEMPT_VALUE",
+      "value": "0"
+     },
+     {
+      "column": "CERT_WATER_MGMT_EXEMPT_VALUE",
+      "value": "0"
+     },
+     {
+      "column": "CERT_NON_SCHOOL_EXEMPT_VALUE",
+      "value": "0"
+     },
+     {
+      "column": "CERT_SCHOOL_TAXABLE_VALUE",
+      "value": "109870"
+     },
+     {
+      "column": "CERT_WATER_MGMT_TAXABLE_VALUE",
+      "value": "108527"
+     },
+     {
+      "column": "CERT_NON_SCHOOL_TAXABLE_VALUE",
+      "value": "108527"
+     },
+     {
+      "column": "CERT_NON_SCHOOL_ASSESSED_VALUE",
+      "value": "108527"
+     },
+     {
+      "column": "ACREAGE",
+      "value": ".08"
+     },
+     {
+      "column": "ACREAGE_DESCRIPTION",
+      "value": "ESTIMATED"
+     },
+     {
+      "column": "SUBDIVISION_NUMBER",
+      "value": "213304A"
+     },
+     {
+      "column": "SUBDIVISION_NAME",
+      "value": "████████",
+      "hidden": true
+     }
+    ],
+    "line": "213304  A0010,STRINGER VENTURES LLC,,████████,████████,,,████████,████████,████████,,,,████████,████████,,████████,████████,904,72,1,1984,212840  D0011,1,02/2011,825000,4216,579,I,WD,05 ,07/2009,100,4012,769,I,QC,11 ,109870,97870,12000,0,0,109870,109870,212840  D0011,09/28/2026,0107 - Townhouse,WARRANTY DEED,QUIT CLAIM,0,0,0,0,109870,108527,108527,108527,.08,ESTIMATED,213304A,████████",
+    "file": "Certified_Data.csv",
+    "downloaded": "2026-09-28"
+   }
+  },
+  {
+   "id": "sunbiz",
+   "name": "Sunbiz company registry",
+   "custodian": "Florida Department of State, Division of Corporations",
+   "whatItIs": "The state's registry of every Florida company (LLCs, corporations, partnerships), with its status, addresses, officers and registered agent. It's where we look up a business owner found in the property records.",
+   "links": [
+    {
+     "label": "Data downloads",
+     "url": "https://dos.fl.gov/sunbiz/other-services/data-downloads/"
+    },
+    {
+     "label": "Quarterly data",
+     "url": "https://dos.fl.gov/sunbiz/other-services/data-downloads/quarterly-data/"
+    },
+    {
+     "label": "Field definitions",
+     "url": "https://dos.sunbiz.org/data-definitions/cor.html"
+    }
+   ],
+   "method": "Download from the state's public file server (SFTP). The shared public login is posted on the download page; no account or fee.",
+   "pulled": [
+    {
+     "what": "cordata.zip, the July 10, 2026 quarterly file",
+     "detail": "1,819,049,954 bytes zipped (18.47 GB unzipped) in 10 files; 12,808,196 company records",
+     "cite": "this record"
+    }
+   ],
+   "became": "Possible company matches for the 13,241 organization names on this site, each with its filing status and type.",
+   "catches": [
+    {
+     "fact": "67.92% of the 12,808,196 records in the registry file are inactive companies (dissolved, revoked or withdrawn), so a matching name can point to a company that no longer operates.",
+     "cite": "this record"
+    },
+    {
+     "fact": "One registered-agent address in St. Petersburg is the main address of about 86,500 active companies, so a shared address alone can't show that companies are related.",
+     "cite": "this record"
+    },
+    {
+     "fact": "The registry writes \"STRINGER VENTURES, LLC\" with a comma; the property roll drops it. Our name cleanup removes punctuation so the two can be compared, but a matching name is still only a lead.",
+     "cite": "this record"
+    }
+   ],
+   "refresh": {
+    "cadence": "A new full file every January, April, July and October, plus daily change files.",
+    "checkUrl": "https://dos.fl.gov/sunbiz/other-services/data-downloads/quarterly-data/",
+    "status": "manual"
+   },
+   "onSite": "One active Florida LLC has this exact name.",
+   "handed": {
+    "downloads": "cordata.zip",
+    "database": "company tables",
+    "api": "company-filing answers",
+    "site": "Follow the records"
+   },
+   "rawRecord": {
+    "file": "cordata6.txt",
+    "recordNumber": 99281,
+    "recordLength": 1440,
+    "shown": "L11000015926STRINGER VENTURES, LLC                                                                                                                                                                          AFLAL           ",
+    "hiddenCharacters": 1220,
+    "fields": [
+     {
+      "name": "Document number",
+      "start": 0,
+      "end": 12,
+      "value": "L11000015926",
+      "meaning": "The company's permanent ID with the state."
+     },
+     {
+      "name": "Company name",
+      "start": 12,
+      "end": 204,
+      "value": "STRINGER VENTURES, LLC",
+      "meaning": "Registered name, with the comma the property roll drops."
+     },
+     {
+      "name": "Status",
+      "start": 204,
+      "end": 205,
+      "value": "A",
+      "meaning": "A = active."
+     },
+     {
+      "name": "Filing type",
+      "start": 205,
+      "end": 220,
+      "value": "FLAL",
+      "meaning": "FLAL = Florida limited liability company."
+     }
+    ],
+    "hiddenNote": "The rest of the record (addresses, officers and the registered agent) is hidden on this site."
+   }
+  },
+  {
+   "id": "acs",
+   "name": "Census survey (ACS 2020–2024)",
+   "custodian": "U.S. Census Bureau",
+   "whatItIs": "The American Community Survey estimates, for each Census tract, how much renters pay compared with what they earn, along with a margin of error for every estimate.",
+   "links": [
+    {
+     "label": "ACS Summary File",
+     "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/"
+    },
+    {
+     "label": "Margin-of-error (replicate) tables",
+     "url": "https://www.census.gov/programs-surveys/acs/data/variance-tables.html"
+    }
+   ],
+   "method": "Download from the Census Bureau's ACS Summary File. Unlike the Census API, it needs no key or account.",
+   "pulled": [
+    {
+     "what": "Ten tract tables (rent, income, tenure, enrollment, population) plus replicate tables for margins of error",
+     "detail": "298 tracts: 219 in Duval and 79 in Leon",
+     "cite": "this record"
+    }
+   ],
+   "became": "Rent-burden shares with 90% intervals for every tract, and the index ranking.",
+   "catches": [
+    {
+     "fact": "In 31 tracts the median rent-to-income figure is capped at \"50% or more\" and stored as 51. We show it as \"50% or more\", never as exactly 51.",
+     "cite": "this record"
+    },
+    {
+     "fact": "19 tracts are at least a quarter college or graduate students (16 of them in Leon), which pushes rent burden up. We flag those tracts instead of dropping them.",
+     "cite": "this record"
+    },
+    {
+     "fact": "The margins of error for our combined shares come from the Census's own replicate tables, not a shortcut formula.",
+     "cite": "this record"
+    }
+   ],
+   "refresh": {
+    "cadence": "Once a year. The 2020–2024 estimates came out January 29, 2026; 2021–2025 is next.",
+    "checkUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/",
+    "status": "manual"
+   },
+   "onSite": "About 66% of renter households in the calculation spend at least 30% of income on rent and utilities.",
+   "handed": {
+    "downloads": "10 survey tables",
+    "database": "tract measures",
+    "api": "places and the index",
+    "site": "Read one place, Compare places"
+   },
+   "rawRecord": {
+    "table": "B25070",
+    "tableName": "Gross rent as a percentage of household income",
+    "header": "GEO_ID,B25070_E001,B25070_M001,B25070_E002,B25070_M002,B25070_E003,B25070_M003,B25070_E004,B25070_M004,B25070_E005,B25070_M005,B25070_E006,B25070_M006,B25070_E007,B25070_M007,B25070_E008,B25070_M008,B25070_E009,B25070_M009,B25070_E010,B25070_M010,B25070_E011,B25070_M011",
+    "row": "1400000US12073002008,1856,411,19,34,271,306,134,116,87,73,75,67,37,38,73,71,85,73,935,262,140,135",
+    "math": {
+     "renterHouseholds": 1856,
+     "notComputable": 140,
+     "computable": 1716,
+     "burdenedParts": {
+      "B25070_E007": 37,
+      "B25070_E008": 73,
+      "B25070_E009": 85,
+      "B25070_E010": 935
+     },
+     "burdened30plus": 1130,
+     "share30plus": 65.9,
+     "severe50plus": 935,
+     "share50plus": 54.5
+    },
+    "columnKey": {
+     "E001": "all renter households",
+     "E007": "30.0–34.9%",
+     "E008": "35.0–39.9%",
+     "E009": "40.0–49.9%",
+     "E010": "50% or more",
+     "E011": "not computed",
+     "M": "margin of error for the column with the same number"
+    }
+   }
+  },
+  {
+   "id": "tiger",
+   "name": "Census tract maps (TIGER 2024)",
+   "custodian": "U.S. Census Bureau",
+   "whatItIs": "The official boundary of every Census tract, so the survey numbers can be drawn on a map and every parcel can be placed in its tract.",
+   "links": [
+    {
+     "label": "Florida tract file",
+     "url": "https://www2.census.gov/geo/tiger/TIGER2024/TRACT/tl_2024_12_tract.zip"
+    }
+   ],
+   "method": "Direct download from the Census Bureau. No login, no fee.",
+   "became": "The tract outlines on every map, and the check that each parcel sits in its tract.",
+   "catches": [
+    {
+     "fact": "24 Duval housing parcels were recorded under tract 106, which isn't in the 2024 tract map. We placed them in tract 106.02, where their map locations fall, and kept the original tract number on record.",
+     "cite": "this record"
+    }
+   ],
+   "refresh": {
+    "cadence": "Once a year.",
+    "checkUrl": "https://www2.census.gov/geo/tiger/TIGER2024/TRACT/tl_2024_12_tract.zip",
+    "status": "automatic"
+   },
+   "onSite": "The outline of tract 20.08 on the Leon County map.",
+   "handed": {
+    "downloads": "tract boundary file",
+    "database": "tract shapes",
+    "api": "maps",
+    "site": "every map"
+   },
+   "files": [
+    {
+     "file": "tl_2024_12_tract.zip",
+     "url": "https://www2.census.gov/geo/tiger/TIGER2024/TRACT/tl_2024_12_tract.zip",
+     "bytes": 13738088,
+     "published": "Fri, 27 Jun 2025 20:05:42 GMT",
+     "downloaded": "2026-11-10"
+    }
+   ],
+   "rawRecord": {
+    "floridaTracts": 5160,
+    "record": {
+     "STATEFP": "12",
+     "COUNTYFP": "073",
+     "TRACTCE": "002008",
+     "GEOID": "12073002008",
+     "GEOIDFQ": "1400000US12073002008",
+     "NAME": "20.08",
+     "NAMELSAD": "Census Tract 20.08",
+     "MTFCC": "G5020",
+     "FUNCSTAT": "S",
+     "ALAND": "1175643",
+     "AWATER": "2805",
+     "INTPTLAT": "+30.4447913",
+     "INTPTLON": "-084.3255327"
+    }
+   }
+  }
+ ],
+ "connections": [
+  {
+   "from": "state-roll",
+   "to": "county",
+   "id": "Parcel ID",
+   "example": "213304  A0010",
+   "explain": "The same ID appears in the state file and the county file (spaces included), so a row in one is the same parcel in the other."
+  },
+  {
+   "from": "state-roll",
+   "to": "acs",
+   "id": "Census block → tract ID",
+   "example": "120730020081 → 12073002008",
+   "explain": "Each parcel row names its Census block. The first 11 digits are the tract, which is how a parcel connects to the survey."
+  },
+  {
+   "from": "acs",
+   "to": "tiger",
+   "id": "Tract ID",
+   "example": "12073002008",
+   "explain": "The survey and the map file use the same tract ID, so the numbers can be drawn inside the right outline."
+  },
+  {
+   "from": "state-roll",
+   "to": "sunbiz",
+   "id": "Owner name → company number",
+   "example": "STRINGER VENTURES LLC ↔ STRINGER VENTURES, LLC → L11000015926",
+   "explain": "We clean both names (punctuation, spacing) and compare them. A match points to a company filing worth checking."
+  }
+ ],
+ "handedSteps": [
+  {
+   "id": "downloads",
+   "title": "Downloads",
+   "short": "exact copies, as published",
+   "plain": "Every file we used, with a note of where it came from, when it was published, when we downloaded it and its size. Nothing is overwritten; a newer download goes in a new dated folder."
+  },
+  {
+   "id": "database",
+   "title": "Database",
+   "short": "cleaned, linked records",
+   "plain": "One PostgreSQL database holds the cleaned records and links them by their shared IDs."
+  },
+  {
+   "id": "api",
+   "title": "Data endpoints",
+   "short": "fixed questions, answered in your browser",
+   "plain": "The site doesn't read the database. It asks a fixed set of questions, and your browser answers them from the saved data files. Each answer names the source files it came from."
+  },
+  {
+   "id": "site",
+   "title": "This site",
+   "short": "6 chapters, one set of data",
+   "plain": "This site. Every chapter reads the same saved data, so each number on it traces back to a downloaded file."
+  }
+ ],
+ "rebuild": {
+  "what": "A rebuild can redo most steps from the saved downloads into a new copy, leaving the current one as it was."
+ },
+ "alsoChecked": [
+  {
+   "id": "hud-multifamily-assistance",
+   "name": "HUD Multifamily Assistance and Section 8 Contracts database",
+   "custodian": "U.S. Department of Housing and Urban Development",
+   "status": "next lead",
+   "links": [
+    {
+     "label": "Multifamily Assistance and Section 8 Contracts database",
+     "url": "https://www.hud.gov/hud-partners/multifamily-assist-section8-database"
+    },
+    {
+     "label": "Property search scope and coverage",
+     "url": "https://www.hud.gov/hud-partners/multifamily-property-search"
+    }
+   ],
+   "whatItIs": "HUD's list of apartment properties that get federal rental assistance, with each property's assistance contracts. A contract is the assistance agreement for a building. It isn't a deed, and it doesn't cover every apartment.",
+   "catches": [
+    {
+     "fact": "485 properties have more than one contract, so adding up homes after attaching the contracts would count some homes twice.",
+     "cite": "this record"
+    },
+    {
+     "fact": "The Shimberg assisted-housing list is partly built from HUD's data, so the two agreeing doesn't confirm anything on its own.",
+     "cite": "this record"
+    },
+    {
+     "fact": "HUD's online map gave details for only 74 of the 79 properties we asked about and no outlines at all, so we can't use it as a map.",
+     "cite": "this record"
+    }
+   ]
+  },
+  {
+   "id": "shimberg-assisted-housing",
+   "name": "Shimberg Center Assisted Housing Inventory (AHI)",
+   "custodian": "University of Florida Shimberg Center (Florida housing data)",
+   "status": "next lead",
+   "links": [
+    {
+     "label": "Assisted Housing Inventory results",
+     "url": "https://flhousingdata.shimberg.ufl.edu/assisted-housing-inventory/results?nid=1"
+    },
+    {
+     "label": "User guide",
+     "url": "https://flhousingdata.shimberg.ufl.edu/assisted-housing-inventory/user-guide"
+    },
+    {
+     "label": "Statewide Excel download",
+     "url": "https://flhousingdata.shimberg.ufl.edu/api/excel/assisted-housing-inventory?nid=1"
+    }
+   ],
+   "whatItIs": "A statewide list of assisted housing developments, with program IDs, parcel numbers, locations and home counts. It combines lists from Florida Housing, HUD, USDA and local housing authorities.",
+   "catches": [
+    {
+     "fact": "59 developments the list marks as \"ready\" sit on parcels outside the property types we count as housing, so our housing filter doesn't catch all rental housing.",
+     "cite": "this record"
+    },
+    {
+     "fact": "Parts of the list were last updated at different times, from 2007 to 2026 (the parcel part is from April 2022), so downloading it in September doesn't make every field current.",
+     "cite": "this record"
+    },
+    {
+     "fact": "Duval parcel IDs in this list usually drop the leading zeros and the county's R at the end, so they need converting before they match. Leon IDs must not be converted the same way.",
+     "cite": "this record"
+    }
+   ]
+  },
+  {
+   "id": "florida-dbpr-lodging",
+   "name": "Florida DBPR public lodging and vacation-rental records",
+   "custodian": "Florida Department of Business and Professional Regulation",
+   "status": "next lead",
+   "links": [
+    {
+     "label": "Lodging public records downloads",
+     "url": "https://www2.myfloridalicense.com/hotels-restaurants/lodging-public-records/"
+    },
+    {
+     "label": "Public records explanation (refresh and scope)",
+     "url": "https://www2.myfloridalicense.com/hotels-restaurants/public-records/"
+    },
+    {
+     "label": "Vacation rental licensing guide",
+     "url": "https://www2.myfloridalicense.com/hotels-restaurants/licensing/vrtsp-guide/"
+    }
+   ],
+   "whatItIs": "The state's licenses for places people stay: apartments, hotels, motels, vacation rentals and condos, plus inspection records. A vacation-rental license is like a restaurant license. It shows permission to operate, not who owns the building.",
+   "catches": [
+    {
+     "fact": "A license shows permission to operate, not who owns or lives in a place. The license holder can be a management company, and long-term rentals aren't listed at all.",
+     "cite": "this record"
+    },
+    {
+     "fact": "The \"Active\" download pages still include delinquent licenses, so we filter by status ourselves instead of trusting the page title.",
+     "cite": "this record"
+    },
+    {
+     "fact": "License numbers didn't match at all between the downloads and the dashboard until we cleaned up the type code and prefix. After that, all 823 Duval and 187 Leon licenses lined up.",
+     "cite": "this record"
+    }
+   ]
+  },
+  {
+   "id": "county-clerks-official-records",
+   "name": "Duval and Leon County Clerks of Court Official Records",
+   "custodian": "Duval County Clerk of the Circuit Court and Comptroller; Leon County Clerk of the Circuit Court and Comptroller",
+   "status": "cost",
+   "links": [
+    {
+     "label": "Duval Official Records search",
+     "url": "https://or.duvalclerk.com/"
+    },
+    {
+     "label": "Duval Official Records and Research page",
+     "url": "https://www.duvalclerk.com/departments/county-services/official-records-and-research"
+    },
+    {
+     "label": "Leon Official Records search",
+     "url": "https://lforms.leonclerk.com/official_records/"
+    },
+    {
+     "label": "Leon Official Records landing page",
+     "url": "https://leonclerk.com/helpful-resources/records/official-records/"
+    }
+   ],
+   "whatItIs": "The legal record of every recorded deed: everyone named on it, the kind of document, the recording date, the book and page, and a picture of the document. This is the final word on who a deed named.",
+   "catches": [
+    {
+     "fact": "Neither county offers a free bulk download. A bulk copy would be a special paid request, and Duval charges $35 an hour for programmer time.",
+     "cite": "this record"
+    },
+    {
+     "fact": "Online records go back to 1988 in Duval and 1945 in Leon, both further back than the state's 1990 minimum.",
+     "cite": "this record"
+    },
+    {
+     "fact": "Duval's search makes you accept a disclaimer first, so automated searching isn't appropriate without the Clerk's permission.",
+     "cite": "this record"
+    }
+   ]
+  },
+  {
+   "id": "jacksonville-stable-housing",
+   "name": "Jacksonville Stable Housing Coalition / JALA rental registry",
+   "custodian": "Jacksonville Stable Housing Coalition and Jacksonville Area Legal Aid (announced by the City of Jacksonville)",
+   "status": "next lead",
+   "links": [
+    {
+     "label": "Public search interface",
+     "url": "https://registry.jaxstablehousing.org/static/index.html"
+    },
+    {
+     "label": "Data sources and limitations",
+     "url": "https://jaxstablehousing.org/rental-registry-data-sources-and-limitations/"
+    },
+    {
+     "label": "City announcement",
+     "url": "https://www.jacksonville.gov/welcome/featured-news/stable-housing-website-launched-with-city-code-enforcement-data"
+    }
+   ],
+   "whatItIs": "A search tool that links property records, city code-enforcement cases and eviction filings in Jacksonville. The coalition builds it from other offices' records, so it isn't the original clerk or appraiser record.",
+   "catches": [
+    {
+     "fact": "It's built from the same appraiser and clerk records we use, so when it agrees with us that doesn't count as a separate check.",
+     "cite": "this record"
+    },
+    {
+     "fact": "It's a snapshot from early August 2026: code cases go back to January 2019 and eviction cases to January 2013. Evictions were matched by address, and cases that didn't match were left out.",
+     "cite": "this record"
+    },
+    {
+     "fact": "We found no bulk download, no data feed, no reuse terms and no fixed update schedule, so we can't add it to our downloads yet.",
+     "cite": "this record"
+    }
+   ]
+  },
+  {
+   "id": "alternative-counties",
+   "name": "Hillsborough, Miami-Dade, and Broward County records (evaluated alternatives)",
+   "custodian": "Hillsborough County Property Appraiser and Clerk; Miami-Dade County Property Appraiser; Broward County Official Records",
+   "status": "for expanding",
+   "links": [
+    {
+     "label": "Hillsborough Property Appraiser downloads",
+     "url": "https://downloads.hcpafl.org/"
+    },
+    {
+     "label": "Hillsborough Clerk daily index files",
+     "url": "https://publicrec.hillsclerk.com/OfficialRecords/DailyIndexes/"
+    },
+    {
+     "label": "Miami-Dade Property Appraiser bulk data",
+     "url": "https://bbs.miamidadepa.gov/"
+    },
+    {
+     "label": "Broward Official Records",
+     "url": "https://officialrecords.broward.org/AcclaimWeb"
+    }
+   ],
+   "whatItIs": "Three other Florida counties we looked at as backups or as the next counties to add, to test whether our system would work beyond Duval and Leon.",
+   "catches": [
+    {
+     "fact": "Miami-Dade charges $50 per bulk file and requires an account with prepaid credits. Custom requests can take weeks.",
+     "cite": "this record"
+    },
+    {
+     "fact": "Hillsborough's Clerk deletes its daily deed index files after about two months, so tracking deeds over time means saving each file as it comes out.",
+     "cite": "this record"
+    },
+    {
+     "fact": "Hillsborough's own guide to the daily files is out of date: the real files include the document number and different action codes than it describes.",
+     "cite": "this record"
+    }
+   ]
+  },
+  {
+   "id": "fincen-beneficial-ownership",
+   "name": "FinCEN Beneficial Ownership Information (BOI)",
+   "custodian": "Financial Crimes Enforcement Network (FinCEN)",
+   "status": "dead end",
+   "links": [
+    {
+     "label": "BOI guidance",
+     "url": "https://www.fincen.gov/boi"
+    },
+    {
+     "label": "BOI FAQs",
+     "url": "https://www.fincen.gov/boi-faqs"
+    }
+   ],
+   "whatItIs": "A federal program where companies report the people who really own or control them. We hoped it would show who is behind companies, but it isn't open to public research.",
+   "catches": [
+    {
+     "fact": "FinCEN's final rule, in effect August 14, 2026, permanently exempts U.S. companies and no longer requires reporting U.S. owners.",
+     "cite": "this record"
+    },
+    {
+     "fact": "Only authorized agencies can see the reports. There's no public access and no way to get them through a public-records request, so a missing report tells the public nothing.",
+     "cite": "this record"
+    }
+   ]
+  }
+ ]
+}

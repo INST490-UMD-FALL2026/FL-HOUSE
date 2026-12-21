@@ -1,0 +1,109 @@
+.downloads {
+  display: grid;
+  gap: clamp(3rem, 6vw, 5rem);
+}
+.downloads-head {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+  gap: 0.6rem clamp(1.5rem, 4vw, 4.5rem);
+  align-items: end;
+  padding-top: 1rem;
+  border-top: 1px solid var(--ink);
+  margin-bottom: 1.25rem;
+}
+.downloads-head .small {
+  color: var(--ink-2);
+  padding-bottom: 0.3rem;
+}
+.downloads-list {
+  border: 1px solid var(--rule);
+  background: var(--sheet);
+}
+.downloads-list > li {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr) auto;
+  gap: 0.5rem 1.25rem;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--hair);
+}
+.downloads-list > li:nth-child(even) {
+  background: var(--well);
+}
+.downloads-list > li:last-child {
+  border-bottom: 0;
+}
+.downloads-n {
+  font-family: var(--sans);
+  font-size: 0.8125rem;
+  color: var(--ink-3);
+  align-self: start;
+  padding-top: 0.25rem;
+}
+.downloads-title {
+  font-family: var(--display);
+  font-weight: 750;
+  letter-spacing: -0.012em;
+  font-size: 1.4rem;
+  line-height: 1.2;
+}
+.downloads-list .small {
+  margin: 0.15rem 0 0.35rem;
+  color: var(--ink-2);
+  max-width: 44rem;
+}
+.downloads-index {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.downloads-index-chapter {
+  display: block;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--ink);
+  font-weight: 700;
+}
+.downloads-index-n {
+  display: inline-block;
+  min-width: 1.1rem;
+  color: var(--signal-ink);
+  font-weight: 800;
+}
+.downloads-index ul {
+  display: grid;
+  gap: 0.3rem;
+  margin-top: 0.5rem;
+  font-size: var(--t-small);
+}
+.site-foot {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: clamp(3rem, 6vw, 5rem);
+  padding-top: 1.25rem;
+  padding-bottom: 1rem;
+  border-top: 2px solid var(--ink);
+}
+.site-foot .small {
+  color: var(--ink-2);
+}
+@media (max-width: 900px) {
+  .downloads-head {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .downloads-index {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .downloads-list > li {
+    grid-template-columns: 2rem minmax(0, 1fr);
+  }
+  .downloads-list .btn {
+    grid-column: 2;
+    justify-self: start;
+  }
+  .downloads-index {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

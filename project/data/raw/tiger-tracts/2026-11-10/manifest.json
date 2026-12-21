@@ -1,0 +1,13 @@
+{
+  "bytes": 13738088,
+  "etag": null,
+  "filename": "tl_2024_12_tract.zip",
+  "http_status": 200,
+  "last_modified": "Fri, 27 Jun 2025 20:05:42 GMT",
+  "retrieved_at": "2026-11-10T03:34:58.394657+00:00",
+  "sha256": "dd178ccb9c5324492c22ef82c78bfbfe95ebf5248463eeb85d54b00983d85b3c",
+  "skipped": false,
+  "snapshot_dir": "project/data/raw/tiger-tracts/2026-11-10",
+  "source_id": "tiger-tracts",
+  "url": "https://www2.census.gov/geo/tiger/TIGER2024/TRACT/tl_2024_12_tract.zip"
+}
